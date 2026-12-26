@@ -3,167 +3,6 @@
   <channel id="tv-usa.ewtn">
     <display-name>EWTN United States</display-name>
   </channel>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="tv-usa.ewtn">
-    <title>Daily Mass</title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate Mass from the Our Lady of Angels Chapel in Irondale, AL. (LIVE DAILY at 8 am Eastern)</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/381-1938.jpg" />
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="tv-usa.ewtn">
-    <title>Amahl and the Night Visitors</title>
-    <desc>An inspired performance by the Motor City Lyric Opera highlights this charming story of a poor crippled boy whose act of selflessness is rewarded by a miracle from the Christ child in this classic Christmas opera.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/amahl-and-the-night-visitors-381-377624.jpg" />
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="tv-usa.ewtn">
-    <title>Living Divine Mercy</title>
-    <sub-title>Fr. Chris Explains the Hidden Life of the Holy Family, Pt. 3</sub-title>
-    <desc>Fr. Chris concludes the series on the hidden life of the Holy Family, fittingly airing on Christmas Eve, as told by four Catholic mystics including Bl. Anne Catherine Emmerich.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/LDI.jpg" />
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="tv-usa.ewtn">
-    <title>Choral Meditations on the Nativity</title>
-    <desc>The Nativity of Jesus is brought to life through a series of profound choral meditations at the Basilica of the National Shrine of the Immaculate Conception in Washington, D.C.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/choral-meditations-on-the-nativity-CHN.jpg" />
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225050000 +0000" channel="tv-usa.ewtn">
-    <title>Solemn Mass of Christmas Eve - (BNSIC)</title>
-    <sub-title>Solemn Mass of Christmas Eve</sub-title>
-    <desc>Live from the Basilica of the National Shrine of the Immaculate Conception, Washington, DC, USA.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-christmas-eve-bnsic-SCE.jpg" />
-  </programme>
-  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="tv-usa.ewtn">
-    <title>San Juan Children's Choir Presents: Siempre Navidad</title>
-    <desc>The San Juan Children’s Choir celebrates Christmas with music from around the world; a unique concert expressing the joyful spirit of the holidays in Puerto Rico.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/san-juan-childrens-choir-presents-siempre-navidad-381-182388.jpg" />
-  </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="tv-usa.ewtn">
-    <title>Star Shall Rise</title>
-    <desc>Three wise men traveling to Bethlehem discuss the significance of the star they are following. The drama featuring Raymond Burr provides an unusual perspective on the well-known Magi story.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/star-shall-rise-381-70219.jpg" />
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225084000 +0000" channel="tv-usa.ewtn">
-    <title>Midnight Mass From the Holy Land</title>
-    <desc>Celebrate the Solemnity of the Nativity with Holy Mass, offered in the sacred land where Jesus was born, as the Church honors the most joyful and holy mystery of the Incarnation.</desc>
-  </programme>
-  <programme start="20261225084000 +0000" stop="20261225090000 +0000" channel="tv-usa.ewtn">
-    <title>Art of Faith with Fr. Patrick Van Der Vorst</title>
-    <sub-title>A Christmas Tree in Stained Glass: Unveiling the Jesse Window (Christmas 2025)</sub-title>
-    <desc>Fr. Patrick explores London's Farm Street Church and its radiant Jesse Window, a stained-glass meditation on salvation history, rooted in prophecy and fulfilled in Mary and Christ.</desc>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225103000 +0000" channel="tv-usa.ewtn">
-    <title>Solemn Mass of the Nativity of the Lord</title>
-    <desc>From St Peter's Basilica in Rome.</desc>
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="tv-usa.ewtn">
-    <title>The Gospels</title>
-    <sub-title>Christmas</sub-title>
-    <desc>The true meaning of Christmas. God became human so humans could become become divinized. Jesus was the only person born expressly to die. He came to save us from sin and death.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/christmas-TGS23008.jpg" />
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="tv-usa.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
-  </programme>
-  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="tv-usa.ewtn">
-    <title>Christmas Meditations</title>
-    <sub-title>Christmas Meditations Ep:  00009</sub-title>
-    <desc>Fr. Arellano reflects on being open to the real presence of the Eucharistic Lord during the Christmas season.</desc>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="tv-usa.ewtn">
-    <title>Mary, Mother of God</title>
-    <sub-title>Mary, Wife of St. Joseph</sub-title>
-    <desc>Dr. Dolores Grier offers a reflection on the Virgin Mary in her role as the wife of St. Joseph, and how as the heart of the Holy Family she is the perfect model for mothers and wives.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/mary-wife-of-st-joseph-MMG02602.jpg" />
-  </programme>
-  <programme start="20261225123000 +0000" stop="20261225124900 +0000" channel="tv-usa.ewtn">
-    <title>The Holy Land Rosary</title>
-    <sub-title>Sorrowful Mysteries</sub-title>
-    <desc>Fr. Mitch Pacwa leads the Sorrowful Mysteries of the Rosary from the actual holy sites and shrines where they took place, bringing the Gospels to life and offering a deeper understanding of the Rosary meditations.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/holy-land-rosary-HLR.jpg" />
-  </programme>
-  <programme start="20261225124900 +0000" stop="20261225130000 +0000" channel="tv-usa.ewtn">
-    <title>The Litany of the Most Precious Blood of Jesus</title>
-    <desc>Join the Franciscan Missionaries of the Eternal Word at the Shrine of the Most Blessed Sacrament in Hanceville, Alabama, as they recite this beautiful prayer in honor of the Precious Blood of Jesus shed for our salvation.</desc>
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225143000 +0000" channel="tv-usa.ewtn">
-    <title>Solemn Mass of Christmas - EWTN</title>
-    <sub-title>Solemn Mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
-  </programme>
-  <programme start="20261225143000 +0000" stop="20261225160000 +0000" channel="tv-usa.ewtn">
-    <title>Life on the Rock Cenacolo Christmas Special: Rejoicing in Hope</title>
-    <desc>A glimpse into the daily life of Comunita Cenacolo, a ministry dedicated to healing young adults with addictions. Interviews include coordinators and participants and joyful music performed by Kara Klein and members of Comunita Cenacolo.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/life-on-the-rock-cenacolo-christmas-special-rejoicing-in-hope-381-290282.jpg" />
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="tv-usa.ewtn">
-    <title>At Home With Jim and Joy</title>
-    <sub-title>Stephen Gabriel, Pt. 1</sub-title>
-    <desc>Jim and Joy welcome author Stephen Gabriel, who shares how we are all called to holiness in his book, "Love Finds a Way: Building a Friendship with Christ in the Midst of Life."</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/at-home-with-jim-and-joy-HJJ.jpg" />
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="tv-usa.ewtn">
-    <title>The Carlow Choir Presents: Joy to the World</title>
-    <desc>Enjoy the sounds of the season in this delightful Christmas program from The Carlow Choir.</desc>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225183000 +0000" channel="tv-usa.ewtn">
-    <title>Solemn Mass of Christmas Day (BNSIC)</title>
-    <desc>The Solemn Mass of Christmas Day is offered at the Basilica of the National Shrine of the Immaculate Conception in Washington, D.C., as the Church rejoices in the Incarnate Word.</desc>
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="tv-usa.ewtn">
-    <title>Word Is Born: Christmas With the Louisville Chorus</title>
-    <desc>The Louisville Chorus celebrates the sounds of the season in this special presentation of Christmas favorites.  The choir performs in the historic Saint Martin of Tours Church in Louisville, Kentucky.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/word-is-born-christmas-with-the-louisville-chorus-381-185090.jpg" />
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="tv-usa.ewtn">
-    <title>Life on the Rock</title>
-    <sub-title>MFVA Friars, Pt. 1</sub-title>
-    <desc>Fr. Joseph and Fr. Patrick sit down with Fr. Mark and Brother John to share heartwarming Christmas stories, cherished traditions, and the joys of the season from the MFVA friary.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/life-on-the-rock-ROK.jpg" />
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="tv-usa.ewtn">
-    <title>Christopher Classic Christmas</title>
-    <desc>The Christophers' founder Father James Keller, M. M. joins Snooky Lanson, June Valli, Mario Lanza, Rosalind Russell and Danny Thomas for a celebration of the Christmas season.</desc>
-  </programme>
-  <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="tv-usa.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
-  </programme>
-  <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="tv-usa.ewtn">
-    <title>The Holy Rosary With Mother Angelica</title>
-    <sub-title>Joyful Mysteries</sub-title>
-    <desc>Mother Angelica and the Poor Clares of Perpetual Adoration recite the Joyful Mysteries of the Rosary from the Shrine of the Most Blessed Sacrament in Hanceville, Alabama.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/The-Holy-Rosary-With-Mother-Angelica-HRM13001.jpg" />
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="tv-usa.ewtn">
-    <title>The First Christmas</title>
-    <desc>A colorful, animated production, narrated by Christopher Plummer, that tells the traditional story of the birth of Jesus.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/the-first-christmas-381-173884.jpg" />
-  </programme>
-  <programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="tv-usa.ewtn">
-    <title>We Are Catholic</title>
-    <sub-title>Christmas Special</sub-title>
-    <desc>A Christmas story bringing together the world's largest Christmas tree, a helicopter, and some lost boys, with surprising results.</desc>
-  </programme>
-  <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="tv-usa.ewtn">
-    <title>Church and the Poor: Caribbean Christmas</title>
-    <desc>The Missionaries of the Poor celebrate the Birth of Christ with enriching, joyous melodies and vibrant presentations with a Caribbean Spirit.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/church-and-the-poor-caribbean-christmas-381-273846.jpg" />
-  </programme>
-  <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="tv-usa.ewtn">
-    <title>An EWTN Holy Land Experience</title>
-    <sub-title>An EWTN Holy Land Experience: Christmas</sub-title>
-    <desc>Delve into the mystery of Incarnation as Fr. Joseph and Fr. Mark journey to sites throughout Bethlehem for an unforgettable Christmas experience.</desc>
-  </programme>
-  <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="tv-usa.ewtn">
-    <title>The Promise</title>
-    <desc>A touching and insightful dramatization, looking inside Gospel events relating to the Annunciation and birth of Christ.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/the-promise-381-114162.jpg" />
-  </programme>
-  <programme start="20261225233000 +0000" stop="20261226010000 +0000" channel="tv-usa.ewtn">
-    <title>Solemn Mass of the Nativity of the Lord</title>
-    <desc>From St Peter's Basilica in Rome.</desc>
-  </programme>
   <programme start="20261226010000 +0000" stop="20261226023000 +0000" channel="tv-usa.ewtn">
     <title>Life of Christ</title>
     <sub-title>Savior (the) Ep:  00001</sub-title>
@@ -1362,170 +1201,172 @@
     <title>Daily Mass</title>
     <desc>The Franciscan Missionaries of the Eternal Word celebrate Mass from the Our Lady of Angels Chapel in Irondale, AL. (LIVE DAILY at 8 am Eastern)</desc>
   </programme>
-  <channel id="tv-can.ewtn">
-    <display-name>EWTN Canada</display-name>
-  </channel>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="tv-can.ewtn">
-    <title>Daily Mass</title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate Mass from the Our Lady of Angels Chapel in Irondale, AL. (LIVE DAILY at 8 am Eastern)</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/381-1938.jpg" />
+  <programme start="20270101004500 +0000" stop="20270101010000 +0000" channel="tv-usa.ewtn">
+    <title>Into the Breach: the Mission of the Family</title>
+    <sub-title>Creating a Legacy of Faith</sub-title>
+    <desc>In a world that doesn’t value Christian ideals, how can we raise spiritually strong children? Discover what can instill an authentic desire in our children to deepen their Faith.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/creating-a-legacy-of-faith-IBM24005.jpg" />
   </programme>
-  <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="tv-can.ewtn">
-    <title>Amahl and the Night Visitors</title>
-    <desc>An inspired performance by the Motor City Lyric Opera highlights this charming story of a poor crippled boy whose act of selflessness is rewarded by a miracle from the Christ child in this classic Christmas opera.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/amahl-and-the-night-visitors-381-377624.jpg" />
+  <programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="tv-usa.ewtn">
+    <title>Vaticano</title>
+    <sub-title>The Sacred Sounds of Christmas</sub-title>
+    <desc>Presenting the latest news from the Vatican with excerpts and analysis of the Holy Father’s recent audiences and writings, newsmaker interviews, highlights of recent events, and feature segments- all from the heart of the Universal Church.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-EVA.jpg" />
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="tv-can.ewtn">
+  <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="tv-usa.ewtn">
     <title>Living Divine Mercy</title>
-    <sub-title>Fr. Chris Explains the Hidden Life of the Holy Family, Pt. 3</sub-title>
-    <desc>Fr. Chris concludes the series on the hidden life of the Holy Family, fittingly airing on Christmas Eve, as told by four Catholic mystics including Bl. Anne Catherine Emmerich.</desc>
+    <desc>Fr. Chris Alar, M.I.C. helps viewers get a better understanding of the Divine Mercy message, and shares powerful, real life examples of people who live Divine Mercy in their every day lives.</desc>
     <icon src="https://www.ewtn.com/img/tv/highlights/LDI.jpg" />
   </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="tv-can.ewtn">
-    <title>Choral Meditations on the Nativity</title>
-    <desc>The Nativity of Jesus is brought to life through a series of profound choral meditations at the Basilica of the National Shrine of the Immaculate Conception in Washington, D.C.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/choral-meditations-on-the-nativity-CHN.jpg" />
+  <programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="tv-usa.ewtn">
+    <title>Ireland’s Footprint in Rome</title>
+    <desc>In this EWTN News special, Colm Flynn explores the enduring ties between Ireland and the Eternal City, uncovers lesser-known Irish connections, and examines what remains of Ireland’s spiritual footprint in Rome today.</desc>
   </programme>
-  <programme start="20261225030000 +0000" stop="20261225050000 +0000" channel="tv-can.ewtn">
-    <title>Solemn Mass of Christmas Eve - (BNSIC)</title>
-    <sub-title>Solemn Mass of Christmas Eve</sub-title>
-    <desc>Live from the Basilica of the National Shrine of the Immaculate Conception, Washington, DC, USA.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-christmas-eve-bnsic-SCE.jpg" />
+  <programme start="20270101023000 +0000" stop="20270101033000 +0000" channel="tv-usa.ewtn">
+    <title>The Catholic University of America's Christmas Concert</title>
+    <desc>Experience the Catholic University of America's annual Christmas Concert, featuring a brilliant and heartwarming blend of angelic voices and the wonderful sounds of the season.</desc>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="tv-can.ewtn">
-    <title>San Juan Children's Choir Presents: Siempre Navidad</title>
-    <desc>The San Juan Children’s Choir celebrates Christmas with music from around the world; a unique concert expressing the joyful spirit of the holidays in Puerto Rico.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/san-juan-childrens-choir-presents-siempre-navidad-381-182388.jpg" />
+  <programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="tv-usa.ewtn">
+    <title>Feasts &amp; Seasons - the Year ‘Round</title>
+    <sub-title>Christmas &amp; Epiphany</sub-title>
+    <desc>Joanna Bogle shares some of her favorite crafts and traditions that help keep the true meaning and spirit of Christmas.</desc>
   </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="tv-can.ewtn">
+  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="tv-usa.ewtn">
+    <title>Women of Grace</title>
+    <sub-title>Christmas Memories &amp; Moments With Fr. Joseph Tuscan, OFM Cap.</sub-title>
+    <desc>Fr. Joseph Tuscan, OFM Cap., shares how a familiar carol, a fragrant holiday dinner, and Midnight Mass transport him to times, places, and people who made his Christmases special.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/women-of-grace-WGR.jpg" />
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="tv-usa.ewtn">
     <title>Star Shall Rise</title>
     <desc>Three wise men traveling to Bethlehem discuss the significance of the star they are following. The drama featuring Raymond Burr provides an unusual perspective on the well-known Magi story.</desc>
     <icon src="https://www.ewtn.com/img/tv/highlights/star-shall-rise-381-70219.jpg" />
   </programme>
-  <programme start="20261225060000 +0000" stop="20261225084000 +0000" channel="tv-can.ewtn">
-    <title>Midnight Mass From the Holy Land</title>
-    <desc>Celebrate the Solemnity of the Nativity with Holy Mass, offered in the sacred land where Jesus was born, as the Church honors the most joyful and holy mystery of the Incarnation.</desc>
+  <programme start="20270101050000 +0000" stop="20270101063000 +0000" channel="tv-usa.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
   </programme>
-  <programme start="20261225084000 +0000" stop="20261225090000 +0000" channel="tv-can.ewtn">
-    <title>Art of Faith with Fr. Patrick Van Der Vorst</title>
-    <sub-title>A Christmas Tree in Stained Glass: Unveiling the Jesse Window (Christmas 2025)</sub-title>
-    <desc>Fr. Patrick explores London's Farm Street Church and its radiant Jesse Window, a stained-glass meditation on salvation history, rooted in prophecy and fulfilled in Mary and Christ.</desc>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225103000 +0000" channel="tv-can.ewtn">
-    <title>Solemn Mass of the Nativity of the Lord</title>
-    <desc>From St Peter's Basilica in Rome.</desc>
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="tv-can.ewtn">
-    <title>The Gospels</title>
-    <sub-title>Christmas</sub-title>
-    <desc>The true meaning of Christmas. God became human so humans could become become divinized. Jesus was the only person born expressly to die. He came to save us from sin and death.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/christmas-TGS23008.jpg" />
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="tv-can.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
-  </programme>
-  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="tv-can.ewtn">
-    <title>Christmas Meditations</title>
-    <sub-title>Christmas Meditations Ep:  00009</sub-title>
-    <desc>Fr. Arellano reflects on being open to the real presence of the Eucharistic Lord during the Christmas season.</desc>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="tv-can.ewtn">
-    <title>Mary, Mother of God</title>
-    <sub-title>Mary, Wife of St. Joseph</sub-title>
-    <desc>Dr. Dolores Grier offers a reflection on the Virgin Mary in her role as the wife of St. Joseph, and how as the heart of the Holy Family she is the perfect model for mothers and wives.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/mary-wife-of-st-joseph-MMG02602.jpg" />
-  </programme>
-  <programme start="20261225123000 +0000" stop="20261225124900 +0000" channel="tv-can.ewtn">
-    <title>The Holy Land Rosary</title>
-    <sub-title>Sorrowful Mysteries</sub-title>
-    <desc>Fr. Mitch Pacwa leads the Sorrowful Mysteries of the Rosary from the actual holy sites and shrines where they took place, bringing the Gospels to life and offering a deeper understanding of the Rosary meditations.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/holy-land-rosary-HLR.jpg" />
-  </programme>
-  <programme start="20261225124900 +0000" stop="20261225130000 +0000" channel="tv-can.ewtn">
-    <title>The Litany of the Most Precious Blood of Jesus</title>
-    <desc>Join the Franciscan Missionaries of the Eternal Word at the Shrine of the Most Blessed Sacrament in Hanceville, Alabama, as they recite this beautiful prayer in honor of the Precious Blood of Jesus shed for our salvation.</desc>
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225143000 +0000" channel="tv-can.ewtn">
-    <title>Solemn Mass of Christmas - EWTN</title>
-    <sub-title>Solemn Mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
-  </programme>
-  <programme start="20261225143000 +0000" stop="20261225160000 +0000" channel="tv-can.ewtn">
+  <programme start="20270101063000 +0000" stop="20270101080000 +0000" channel="tv-usa.ewtn">
     <title>Life on the Rock Cenacolo Christmas Special: Rejoicing in Hope</title>
     <desc>A glimpse into the daily life of Comunita Cenacolo, a ministry dedicated to healing young adults with addictions. Interviews include coordinators and participants and joyful music performed by Kara Klein and members of Comunita Cenacolo.</desc>
     <icon src="https://www.ewtn.com/img/tv/highlights/life-on-the-rock-cenacolo-christmas-special-rejoicing-in-hope-381-290282.jpg" />
   </programme>
-  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="tv-can.ewtn">
+  <programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="tv-usa.ewtn">
+    <title>Ireland’s Footprint in Rome</title>
+    <desc>In this EWTN News special, Colm Flynn explores the enduring ties between Ireland and the Eternal City, uncovers lesser-known Irish connections, and examines what remains of Ireland’s spiritual footprint in Rome today.</desc>
+  </programme>
+  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="tv-usa.ewtn">
     <title>At Home With Jim and Joy</title>
-    <sub-title>Stephen Gabriel, Pt. 1</sub-title>
-    <desc>Jim and Joy welcome author Stephen Gabriel, who shares how we are all called to holiness in his book, "Love Finds a Way: Building a Friendship with Christ in the Midst of Life."</desc>
+    <sub-title>Reflections on 2026 Guests, Pt. 1</sub-title>
+    <desc>Jim and Joy begin their 2026 Year in Review, highlighting favorite guest moments focused on the formation of men and equipping the laity with a deeper understanding of the faith.</desc>
     <icon src="https://www.ewtn.com/img/tv/highlights/at-home-with-jim-and-joy-HJJ.jpg" />
   </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="tv-can.ewtn">
-    <title>The Carlow Choir Presents: Joy to the World</title>
-    <desc>Enjoy the sounds of the season in this delightful Christmas program from The Carlow Choir.</desc>
+  <programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="tv-usa.ewtn">
+    <title>Holy Mass on the Solemnity of Mary, Mother of God</title>
+    <sub-title>Solemnity of Mary, Mother of God</sub-title>
+    <desc>Pope Leo XIV presides at Mass in St. Peter's Basilica for the Solemnity of Mary and the 60th World Day of Peace, whose theme addresses moral limits on military technology and AI.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225183000 +0000" channel="tv-can.ewtn">
-    <title>Solemn Mass of Christmas Day (BNSIC)</title>
-    <desc>The Solemn Mass of Christmas Day is offered at the Basilica of the National Shrine of the Immaculate Conception in Washington, D.C., as the Church rejoices in the Incarnate Word.</desc>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="tv-usa.ewtn">
+    <title>Live With Passion With Father Cedric</title>
+    <sub-title>A Lifestyle of Surrender</sub-title>
+    <desc>Accompany Fr. Cedric to discover a fundamental Christian habit of the heart that can transform selfishness into selflessness while glorifying God and becoming fruitful in Him.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/Live-With-Passion-With-Father-Cedric-PWC.jpg" />
   </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="tv-can.ewtn">
-    <title>Word Is Born: Christmas With the Louisville Chorus</title>
-    <desc>The Louisville Chorus celebrates the sounds of the season in this special presentation of Christmas favorites.  The choir performs in the historic Saint Martin of Tours Church in Louisville, Kentucky.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/word-is-born-christmas-with-the-louisville-chorus-381-185090.jpg" />
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="tv-usa.ewtn">
+    <title>Special Angelus With Pope Leo XIV: On the Solemnity of Mary, Mother of God</title>
+    <desc>From St. Peter's Square in Rome.</desc>
   </programme>
-  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="tv-can.ewtn">
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="tv-usa.ewtn">
+    <title>Healing the Culture: a Pro-Life Philosophy</title>
+    <sub-title>Suffering, Part 2</sub-title>
+    <desc>Father Spitzer describes how suffering leads people to move beyond themselves.</desc>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="tv-usa.ewtn">
+    <title>Franciscan First Friday Holy Hour</title>
+    <desc>Beautiful hymns and a Consecration to the Sacred Heart of Jesus make this Franciscan First Friday Holy Hour a wonderful opportunity to grow in your own personal devotion to our Lord.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/franciscan-first-friday-holy-hour-381-387763.jpg" />
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101143000 +0000" channel="tv-usa.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101151500 +0000" channel="tv-usa.ewtn">
+    <title>Cousins in Christ</title>
+    <desc>Celebrate the birth of our Savior with the Cousins in Christ, as they share a collection of favorite Christmas songs.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/cousins-in-christ-381-88596.jpg" />
+  </programme>
+  <programme start="20270101151500 +0000" stop="20270101153000 +0000" channel="tv-usa.ewtn">
+    <title>Into the Breach: the Mission of the Family</title>
+    <sub-title>The Gift of Children</sub-title>
+    <desc>Discover God’s image of the Holy Trinity in His design of the family and how the gift of children brings the chance to experience the comprehensive love shared within the Trinity.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/the-gift-of-children-IBM24003.jpg" />
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="tv-usa.ewtn">
+    <title>Mary, Mother of God</title>
+    <desc>Fr. Benedict Groeschel offers an insightful meditation on Mary as the Mother of God, Mother of the Church, and our Mother, using Sacred Scripture and the writing of the saints as his foundation.</desc>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="tv-usa.ewtn">
+    <title>At Home With Jim and Joy</title>
+    <sub-title>Reflections on 2026 Guests, Pt. 1</sub-title>
+    <desc>Jim and Joy begin their 2026 Year in Review, highlighting favorite guest moments focused on the formation of men and equipping the laity with a deeper understanding of the faith.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/at-home-with-jim-and-joy-HJJ.jpg" />
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101180000 +0000" channel="tv-usa.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="tv-usa.ewtn">
+    <title>Women of Grace</title>
+    <sub-title>Christmas Memories &amp; Moments With Sr. Joseph Andrew, OP</sub-title>
+    <desc>Sr. Joseph Andrew Bogdanowicz, OP, shares memories and traditions that draw us to the wonder of the Incarnation and help us carry the light of the Christ Child into the year ahead.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/women-of-grace-WGR.jpg" />
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="tv-usa.ewtn">
+    <title>How to Pray for Your Sons &amp; Daughters &amp; Loved Ones</title>
+    <sub-title>When We Pray We Don'T Stand Alone</sub-title>
+    <desc>Vernon assures us in our weakness that when we pray for our loved ones, we pray in the company of Jesus.</desc>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="tv-usa.ewtn">
     <title>Life on the Rock</title>
-    <sub-title>MFVA Friars, Pt. 1</sub-title>
-    <desc>Fr. Joseph and Fr. Patrick sit down with Fr. Mark and Brother John to share heartwarming Christmas stories, cherished traditions, and the joys of the season from the MFVA friary.</desc>
+    <sub-title>MFVA Friars, Pt. 2</sub-title>
+    <desc>Fr. Mark and Brother John close out 2026 by reflecting on the year's most memorable highlights and sharing a few of their favorite episodes from the past twelve months of the show.</desc>
     <icon src="https://www.ewtn.com/img/tv/highlights/life-on-the-rock-ROK.jpg" />
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="tv-can.ewtn">
-    <title>Christopher Classic Christmas</title>
-    <desc>The Christophers' founder Father James Keller, M. M. joins Snooky Lanson, June Valli, Mario Lanza, Rosalind Russell and Danny Thomas for a celebration of the Christmas season.</desc>
+  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="tv-usa.ewtn">
+    <title>Stations of the Cross</title>
+    <desc>Using St. Alphonsus Liguori's Prayers as a guide, pray the traditional Stations of the Cross aiding your meditation with live-action images from Christ's Passion.</desc>
   </programme>
-  <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="tv-can.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
+  <programme start="20270101200000 +0000" stop="20270101202000 +0000" channel="tv-usa.ewtn">
+    <title>Chaplet of Divine Mercy</title>
+    <desc>From the chapel of the National Shrine of the Divine Mercy in Stockbridge, Massachusetts.</desc>
   </programme>
-  <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="tv-can.ewtn">
-    <title>The Holy Rosary With Mother Angelica</title>
-    <sub-title>Joyful Mysteries</sub-title>
-    <desc>Mother Angelica and the Poor Clares of Perpetual Adoration recite the Joyful Mysteries of the Rosary from the Shrine of the Most Blessed Sacrament in Hanceville, Alabama.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/The-Holy-Rosary-With-Mother-Angelica-HRM13001.jpg" />
+  <programme start="20270101202000 +0000" stop="20270101203000 +0000" channel="tv-usa.ewtn">
+    <title>Live Adoration From EWTN Chapel</title>
+    <desc>From Our Lady of the Angels Chapel in Irondale, AL.</desc>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="tv-can.ewtn">
-    <title>The First Christmas</title>
-    <desc>A colorful, animated production, narrated by Christopher Plummer, that tells the traditional story of the birth of Jesus.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/the-first-christmas-381-173884.jpg" />
+  <programme start="20270101203000 +0000" stop="20270101220000 +0000" channel="tv-usa.ewtn">
+    <title>Holy Mass on the Solemnity of Mary, Mother of God</title>
+    <sub-title>Solemnity of Mary, Mother of God</sub-title>
+    <desc>Pope Leo XIV presides at Mass in St. Peter's Basilica for the Solemnity of Mary and the 60th World Day of Peace, whose theme addresses moral limits on military technology and AI.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
   </programme>
-  <programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="tv-can.ewtn">
-    <title>We Are Catholic</title>
-    <sub-title>Christmas Special</sub-title>
-    <desc>A Christmas story bringing together the world's largest Christmas tree, a helicopter, and some lost boys, with surprising results.</desc>
+  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="tv-usa.ewtn">
+    <title>Images of Mary</title>
+    <sub-title>Mother of God</sub-title>
+    <desc>Mary, the Mother of God who sacrifices for her Divine Son. She is able to detach herself from her Son whom she loves so much. Once again, she trusts God to take care of everything. We need to follow her example.</desc>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="tv-can.ewtn">
-    <title>Church and the Poor: Caribbean Christmas</title>
-    <desc>The Missionaries of the Poor celebrate the Birth of Christ with enriching, joyous melodies and vibrant presentations with a Caribbean Spirit.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/church-and-the-poor-caribbean-christmas-381-273846.jpg" />
+  <programme start="20270101223000 +0000" stop="20270102013000 +0000" channel="tv-usa.ewtn">
+    <title>Seek 2027</title>
+    <sub-title>Opening Mass &amp; Keynote Session</sub-title>
+    <desc>Chris Stefanick and Fr. John Burns will give the keynotes.</desc>
   </programme>
-  <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="tv-can.ewtn">
-    <title>An EWTN Holy Land Experience</title>
-    <sub-title>An EWTN Holy Land Experience: Christmas</sub-title>
-    <desc>Delve into the mystery of Incarnation as Fr. Joseph and Fr. Mark journey to sites throughout Bethlehem for an unforgettable Christmas experience.</desc>
-  </programme>
-  <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="tv-can.ewtn">
-    <title>The Promise</title>
-    <desc>A touching and insightful dramatization, looking inside Gospel events relating to the Annunciation and birth of Christ.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/the-promise-381-114162.jpg" />
-  </programme>
-  <programme start="20261225233000 +0000" stop="20261226010000 +0000" channel="tv-can.ewtn">
-    <title>Solemn Mass of the Nativity of the Lord</title>
-    <desc>From St Peter's Basilica in Rome.</desc>
-  </programme>
+  <channel id="tv-can.ewtn">
+    <display-name>EWTN Canada</display-name>
+  </channel>
   <programme start="20261226010000 +0000" stop="20261226023000 +0000" channel="tv-can.ewtn">
     <title>Life of Christ</title>
     <sub-title>Savior (the) Ep:  00001</sub-title>
@@ -2724,153 +2565,172 @@
     <title>Daily Mass</title>
     <desc>The Franciscan Missionaries of the Eternal Word celebrate Mass from the Our Lady of Angels Chapel in Irondale, AL. (LIVE DAILY at 8 am Eastern)</desc>
   </programme>
-  <channel id="tv-apac.ewtn">
-    <display-name>EWTN Asia Pacific</display-name>
-  </channel>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="tv-apac.ewtn">
-    <title>The EWTN Family Christmas Special</title>
-    <desc>The Choir of the Eternal Word Television Network performs twelve timeless Christmas hymns on location at the Shrine of the Most Blessed Sacrament. With special introduction by Fr. Joseph Mary Wolfe, M.F.V.A.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/the-ewtn-family-christmas-special-381-366397.jpg" />
+  <programme start="20270101004500 +0000" stop="20270101010000 +0000" channel="tv-can.ewtn">
+    <title>Into the Breach: the Mission of the Family</title>
+    <sub-title>Creating a Legacy of Faith</sub-title>
+    <desc>In a world that doesn’t value Christian ideals, how can we raise spiritually strong children? Discover what can instill an authentic desire in our children to deepen their Faith.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/creating-a-legacy-of-faith-IBM24005.jpg" />
   </programme>
-  <programme start="20261225010000 +0000" stop="20261225022000 +0000" channel="tv-apac.ewtn">
-    <title>Radiating Joy- the Michelle Duppong Story</title>
-    <desc>A moving documentary on Servant of God, Michelle Duppong, who bore witness to heroic Christian suffering, and embodied passion for others to be transformed by the love of Christ.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/radiating-joy-the-michelle-duppong-story-381-390735.jpg" />
+  <programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="tv-can.ewtn">
+    <title>Vaticano</title>
+    <sub-title>The Sacred Sounds of Christmas</sub-title>
+    <desc>Presenting the latest news from the Vatican with excerpts and analysis of the Holy Father’s recent audiences and writings, newsmaker interviews, highlights of recent events, and feature segments- all from the heart of the Universal Church.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-EVA.jpg" />
   </programme>
-  <programme start="20261225022000 +0000" stop="20261225023000 +0000" channel="tv-apac.ewtn">
-    <title>Shawn’s Eyes</title>
-    <desc>Documentary on Shawn Riney, a man born with Down Syndrome, and how his life touches the hearts of families who know him.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/shawns-eyes-381-310406.jpg" />
+  <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="tv-can.ewtn">
+    <title>Living Divine Mercy</title>
+    <desc>Fr. Chris Alar, M.I.C. helps viewers get a better understanding of the Divine Mercy message, and shares powerful, real life examples of people who live Divine Mercy in their every day lives.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/LDI.jpg" />
   </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="tv-apac.ewtn">
-    <title>Choral Meditations on the Nativity</title>
-    <desc>The Nativity of Jesus is brought to life through a series of profound choral meditations at the Basilica of the National Shrine of the Immaculate Conception in Washington, D.C.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/choral-meditations-on-the-nativity-CHN.jpg" />
+  <programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="tv-can.ewtn">
+    <title>Ireland’s Footprint in Rome</title>
+    <desc>In this EWTN News special, Colm Flynn explores the enduring ties between Ireland and the Eternal City, uncovers lesser-known Irish connections, and examines what remains of Ireland’s spiritual footprint in Rome today.</desc>
   </programme>
-  <programme start="20261225030000 +0000" stop="20261225050000 +0000" channel="tv-apac.ewtn">
-    <title>Solemn Mass of Christmas Eve - (BNSIC)</title>
-    <sub-title>Solemn Mass of Christmas Eve</sub-title>
-    <desc>Live from the Basilica of the National Shrine of the Immaculate Conception, Washington, DC, USA.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-christmas-eve-bnsic-SCE.jpg" />
+  <programme start="20270101023000 +0000" stop="20270101033000 +0000" channel="tv-can.ewtn">
+    <title>The Catholic University of America's Christmas Concert</title>
+    <desc>Experience the Catholic University of America's annual Christmas Concert, featuring a brilliant and heartwarming blend of angelic voices and the wonderful sounds of the season.</desc>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="tv-apac.ewtn">
+  <programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="tv-can.ewtn">
     <title>Feasts &amp; Seasons - the Year ‘Round</title>
     <sub-title>Christmas &amp; Epiphany</sub-title>
     <desc>Joanna Bogle shares some of her favorite crafts and traditions that help keep the true meaning and spirit of Christmas.</desc>
   </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="tv-apac.ewtn">
-    <title>Christmas Meditations</title>
-    <sub-title>Christmas Meditations Ep:  00009</sub-title>
-    <desc>Fr. Arellano reflects on being open to the real presence of the Eucharistic Lord during the Christmas season.</desc>
+  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="tv-can.ewtn">
+    <title>Women of Grace</title>
+    <sub-title>Christmas Memories &amp; Moments With Fr. Joseph Tuscan, OFM Cap.</sub-title>
+    <desc>Fr. Joseph Tuscan, OFM Cap., shares how a familiar carol, a fragrant holiday dinner, and Midnight Mass transport him to times, places, and people who made his Christmases special.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/women-of-grace-WGR.jpg" />
   </programme>
-  <programme start="20261225060000 +0000" stop="20261225084000 +0000" channel="tv-apac.ewtn">
-    <title>Midnight Mass From the Holy Land</title>
-    <desc>Celebrate the Solemnity of the Nativity with Holy Mass, offered in the sacred land where Jesus was born, as the Church honors the most joyful and holy mystery of the Incarnation.</desc>
+  <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="tv-can.ewtn">
+    <title>Star Shall Rise</title>
+    <desc>Three wise men traveling to Bethlehem discuss the significance of the star they are following. The drama featuring Raymond Burr provides an unusual perspective on the well-known Magi story.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/star-shall-rise-381-70219.jpg" />
   </programme>
-  <programme start="20261225084000 +0000" stop="20261225090000 +0000" channel="tv-apac.ewtn">
-    <title>Art of Faith with Fr. Patrick Van Der Vorst</title>
-    <sub-title>A Christmas Tree in Stained Glass: Unveiling the Jesse Window (Christmas 2025)</sub-title>
-    <desc>Fr. Patrick explores London's Farm Street Church and its radiant Jesse Window, a stained-glass meditation on salvation history, rooted in prophecy and fulfilled in Mary and Christ.</desc>
+  <programme start="20270101050000 +0000" stop="20270101063000 +0000" channel="tv-can.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
   </programme>
-  <programme start="20261225090000 +0000" stop="20261225103000 +0000" channel="tv-apac.ewtn">
-    <title>Solemn Mass of the Nativity of the Lord</title>
-    <desc>From St Peter's Basilica in Rome.</desc>
+  <programme start="20270101063000 +0000" stop="20270101080000 +0000" channel="tv-can.ewtn">
+    <title>Life on the Rock Cenacolo Christmas Special: Rejoicing in Hope</title>
+    <desc>A glimpse into the daily life of Comunita Cenacolo, a ministry dedicated to healing young adults with addictions. Interviews include coordinators and participants and joyful music performed by Kara Klein and members of Comunita Cenacolo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/life-on-the-rock-cenacolo-christmas-special-rejoicing-in-hope-381-290282.jpg" />
   </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="tv-apac.ewtn">
-    <title>An EWTN Holy Land Experience</title>
-    <sub-title>An EWTN Holy Land Experience: Christmas</sub-title>
-    <desc>Delve into the mystery of Incarnation as Fr. Joseph and Fr. Mark journey to sites throughout Bethlehem for an unforgettable Christmas experience.</desc>
+  <programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="tv-can.ewtn">
+    <title>Ireland’s Footprint in Rome</title>
+    <desc>In this EWTN News special, Colm Flynn explores the enduring ties between Ireland and the Eternal City, uncovers lesser-known Irish connections, and examines what remains of Ireland’s spiritual footprint in Rome today.</desc>
   </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="tv-apac.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
+  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="tv-can.ewtn">
+    <title>At Home With Jim and Joy</title>
+    <sub-title>Reflections on 2026 Guests, Pt. 1</sub-title>
+    <desc>Jim and Joy begin their 2026 Year in Review, highlighting favorite guest moments focused on the formation of men and equipping the laity with a deeper understanding of the faith.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/at-home-with-jim-and-joy-HJJ.jpg" />
   </programme>
-  <programme start="20261225113000 +0000" stop="20261225123000 +0000" channel="tv-apac.ewtn">
-    <title>Mother Angelica Live Classics</title>
-    <sub-title>What Will You Give Christ for Christmas</sub-title>
-    <desc>The wisdom of Mother Angelica lives on as she asks Catholics to remember not only Jesus, but His Mother Mary as well, when deciding what gifts to give this Christmas.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/mother-angelica-live-classics-MA9.jpg" />
+  <programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="tv-can.ewtn">
+    <title>Holy Mass on the Solemnity of Mary, Mother of God</title>
+    <sub-title>Solemnity of Mary, Mother of God</sub-title>
+    <desc>Pope Leo XIV presides at Mass in St. Peter's Basilica for the Solemnity of Mary and the 60th World Day of Peace, whose theme addresses moral limits on military technology and AI.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
   </programme>
-  <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="tv-apac.ewtn">
-    <title>Christmas Matins From Bavaria</title>
-    <desc>This acapella concert, featuring the singing Seminarians of Wigratzbad, captures the wonder and warmth of the Nativity of Christ, and transports the viewer into an ancient world, reminiscent of the chanting monks of old.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/christmas-matins-from-bavaria-381-376850.jpg" />
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="tv-can.ewtn">
+    <title>Live With Passion With Father Cedric</title>
+    <sub-title>A Lifestyle of Surrender</sub-title>
+    <desc>Accompany Fr. Cedric to discover a fundamental Christian habit of the heart that can transform selfishness into selflessness while glorifying God and becoming fruitful in Him.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/Live-With-Passion-With-Father-Cedric-PWC.jpg" />
   </programme>
-  <programme start="20261225130000 +0000" stop="20261225143000 +0000" channel="tv-apac.ewtn">
-    <title>Solemn Mass of Christmas - EWTN</title>
-    <sub-title>Solemn Mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="tv-can.ewtn">
+    <title>Special Angelus With Pope Leo XIV: On the Solemnity of Mary, Mother of God</title>
+    <desc>From St. Peter's Square in Rome.</desc>
   </programme>
-  <programme start="20261225143000 +0000" stop="20261225153000 +0000" channel="tv-apac.ewtn">
-    <title>The Catholic University of America's Christmas Concert</title>
-    <desc>Experience the Catholic University of America's annual Christmas Concert, featuring a brilliant and heartwarming blend of angelic voices and the wonderful sounds of the season.</desc>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="tv-can.ewtn">
+    <title>Healing the Culture: a Pro-Life Philosophy</title>
+    <sub-title>Suffering, Part 2</sub-title>
+    <desc>Father Spitzer describes how suffering leads people to move beyond themselves.</desc>
   </programme>
-  <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="tv-apac.ewtn">
-    <title>Mysteries of the Rosary With Fr. Daley</title>
-    <sub-title>Nativity</sub-title>
-    <desc>Early afternoon sets the stage for Fr. Jacques to meditate on the event of the Birth of our Lord and how to uses this example of the life of Christ in our daily life.</desc>
+  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="tv-can.ewtn">
+    <title>Franciscan First Friday Holy Hour</title>
+    <desc>Beautiful hymns and a Consecration to the Sacred Heart of Jesus make this Franciscan First Friday Holy Hour a wonderful opportunity to grow in your own personal devotion to our Lord.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/franciscan-first-friday-holy-hour-381-387763.jpg" />
   </programme>
-  <programme start="20261225160000 +0000" stop="20261225162000 +0000" channel="tv-apac.ewtn">
+  <programme start="20270101130000 +0000" stop="20270101143000 +0000" channel="tv-can.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101151500 +0000" channel="tv-can.ewtn">
+    <title>Cousins in Christ</title>
+    <desc>Celebrate the birth of our Savior with the Cousins in Christ, as they share a collection of favorite Christmas songs.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/cousins-in-christ-381-88596.jpg" />
+  </programme>
+  <programme start="20270101151500 +0000" stop="20270101153000 +0000" channel="tv-can.ewtn">
+    <title>Into the Breach: the Mission of the Family</title>
+    <sub-title>The Gift of Children</sub-title>
+    <desc>Discover God’s image of the Holy Trinity in His design of the family and how the gift of children brings the chance to experience the comprehensive love shared within the Trinity.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/the-gift-of-children-IBM24003.jpg" />
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="tv-can.ewtn">
+    <title>Mary, Mother of God</title>
+    <desc>Fr. Benedict Groeschel offers an insightful meditation on Mary as the Mother of God, Mother of the Church, and our Mother, using Sacred Scripture and the writing of the saints as his foundation.</desc>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="tv-can.ewtn">
+    <title>At Home With Jim and Joy</title>
+    <sub-title>Reflections on 2026 Guests, Pt. 1</sub-title>
+    <desc>Jim and Joy begin their 2026 Year in Review, highlighting favorite guest moments focused on the formation of men and equipping the laity with a deeper understanding of the faith.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/at-home-with-jim-and-joy-HJJ.jpg" />
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101180000 +0000" channel="tv-can.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="tv-can.ewtn">
+    <title>Women of Grace</title>
+    <sub-title>Christmas Memories &amp; Moments With Sr. Joseph Andrew, OP</sub-title>
+    <desc>Sr. Joseph Andrew Bogdanowicz, OP, shares memories and traditions that draw us to the wonder of the Incarnation and help us carry the light of the Christ Child into the year ahead.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/women-of-grace-WGR.jpg" />
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="tv-can.ewtn">
+    <title>How to Pray for Your Sons &amp; Daughters &amp; Loved Ones</title>
+    <sub-title>When We Pray We Don'T Stand Alone</sub-title>
+    <desc>Vernon assures us in our weakness that when we pray for our loved ones, we pray in the company of Jesus.</desc>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="tv-can.ewtn">
+    <title>Life on the Rock</title>
+    <sub-title>MFVA Friars, Pt. 2</sub-title>
+    <desc>Fr. Mark and Brother John close out 2026 by reflecting on the year's most memorable highlights and sharing a few of their favorite episodes from the past twelve months of the show.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/life-on-the-rock-ROK.jpg" />
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="tv-can.ewtn">
+    <title>Stations of the Cross</title>
+    <desc>Using St. Alphonsus Liguori's Prayers as a guide, pray the traditional Stations of the Cross aiding your meditation with live-action images from Christ's Passion.</desc>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101202000 +0000" channel="tv-can.ewtn">
     <title>Chaplet of Divine Mercy</title>
     <desc>From the chapel of the National Shrine of the Divine Mercy in Stockbridge, Massachusetts.</desc>
   </programme>
-  <programme start="20261225162000 +0000" stop="20261225163000 +0000" channel="tv-apac.ewtn">
-    <title>Reflections With Fr. Leo Clifford</title>
-    <sub-title>The Agony &amp; Ecstasy</sub-title>
-    <desc>Father Leo Clifford reflects on what it means for God to live in the soul.</desc>
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="tv-apac.ewtn">
-    <title>Rosary for Life</title>
-    <desc>Rosary service in Irondale Chapel.</desc>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225183000 +0000" channel="tv-apac.ewtn">
-    <title>Solemn Mass of Christmas Day (BNSIC)</title>
-    <desc>The Solemn Mass of Christmas Day is offered at the Basilica of the National Shrine of the Immaculate Conception in Washington, D.C., as the Church rejoices in the Incarnate Word.</desc>
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="tv-apac.ewtn">
-    <title>The Promise</title>
-    <desc>A touching and insightful dramatization, looking inside Gospel events relating to the Annunciation and birth of Christ.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/the-promise-381-114162.jpg" />
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225192000 +0000" channel="tv-apac.ewtn">
-    <title>Chaplet of Divine Mercy</title>
-    <desc>From the chapel of the National Shrine of the Divine Mercy in Stockbridge, Massachusetts.</desc>
-  </programme>
-  <programme start="20261225192000 +0000" stop="20261225193000 +0000" channel="tv-apac.ewtn">
+  <programme start="20270101202000 +0000" stop="20270101203000 +0000" channel="tv-can.ewtn">
     <title>Live Adoration From EWTN Chapel</title>
     <desc>From Our Lady of the Angels Chapel in Irondale, AL.</desc>
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="tv-apac.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
+  <programme start="20270101203000 +0000" stop="20270101220000 +0000" channel="tv-can.ewtn">
+    <title>Holy Mass on the Solemnity of Mary, Mother of God</title>
+    <sub-title>Solemnity of Mary, Mother of God</sub-title>
+    <desc>Pope Leo XIV presides at Mass in St. Peter's Basilica for the Solemnity of Mary and the 60th World Day of Peace, whose theme addresses moral limits on military technology and AI.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
   </programme>
-  <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="tv-apac.ewtn">
-    <title>Truth in the Heart</title>
-    <sub-title>God Came to Earth for You</sub-title>
-    <desc>Sr. Mary David teaches how God became Man like you and me and is still God.  First grade.</desc>
+  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="tv-can.ewtn">
+    <title>Images of Mary</title>
+    <sub-title>Mother of God</sub-title>
+    <desc>Mary, the Mother of God who sacrifices for her Divine Son. She is able to detach herself from her Son whom she loves so much. Once again, she trusts God to take care of everything. We need to follow her example.</desc>
   </programme>
-  <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="tv-apac.ewtn">
-    <title>Truth in the Heart</title>
-    <sub-title>The Incarnation</sub-title>
-    <desc>Sr. Mary David explores the mystery of the Incarnation in this engaging catechism lesson for children (curriculum level: 1st grade).</desc>
+  <programme start="20270101223000 +0000" stop="20270102013000 +0000" channel="tv-can.ewtn">
+    <title>Seek 2027</title>
+    <sub-title>Opening Mass &amp; Keynote Session</sub-title>
+    <desc>Chris Stefanick and Fr. John Burns will give the keynotes.</desc>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225223000 +0000" channel="tv-apac.ewtn">
-    <title>Solemn Mass of Christmas - EWTN</title>
-    <sub-title>Solemn Mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
-  </programme>
-  <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="tv-apac.ewtn">
-    <title>Church and the Poor: Caribbean Christmas</title>
-    <desc>The Missionaries of the Poor celebrate the Birth of Christ with enriching, joyous melodies and vibrant presentations with a Caribbean Spirit.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/church-and-the-poor-caribbean-christmas-381-273846.jpg" />
-  </programme>
-  <programme start="20261225230000 +0000" stop="20261226001500 +0000" channel="tv-apac.ewtn">
-    <title>In Concert: Sing Noel! a Christmas Concert</title>
-    <desc>From Ottawa, Canada, the Thirteen Strings Candlelight Orchestra and the Seventeen Voyces choir perform Fantasia on Christmas Carols and the Christmas Oratorio; French Noels sung by the Children’s Choir from the Ecole Secondaire De la Salle.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/in-concert-sing-noel-a-christmas-concert-381-289380.jpg" />
-  </programme>
+  <channel id="tv-apac.ewtn">
+    <display-name>EWTN Asia Pacific</display-name>
+  </channel>
   <programme start="20261226001500 +0000" stop="20261226003000 +0000" channel="tv-apac.ewtn">
     <title>Into the Breach: the Mission of the Family</title>
     <sub-title>Creating a Legacy of Faith</sub-title>
@@ -4148,159 +4008,175 @@
     <title>The Catholic University of America's Christmas Concert</title>
     <desc>Experience the Catholic University of America's annual Christmas Concert, featuring a brilliant and heartwarming blend of angelic voices and the wonderful sounds of the season.</desc>
   </programme>
-  <channel id="tv-afas.ewtn">
-    <display-name>EWTN Africa/Asia</display-name>
-  </channel>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="tv-afas.ewtn">
+  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="tv-apac.ewtn">
+    <title>Mary, Mother of God</title>
+    <sub-title>Mary and Her Visit to Elizabeth</sub-title>
+    <desc>Dr. Dolores Grier compares the reverence that the Virgin Mary had for Jesus in her womb with the satanic violence of a society that kills millions of its children in the womb.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/mary-and-her-visit-to-elizabeth-MMG02603.jpg" />
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="tv-apac.ewtn">
+    <title>Saint John- Apostle and Evangelist</title>
+    <desc>An original docudrama on the life and spirituality of John the Evangelist, the apostle who witnessed the Transfiguration of Jesus, stood with Mary at the foot of the Cross, and wrote the Gospel, and Book of Revelation.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/saint-john-apostle-and-evangelist-381-382028.jpg" />
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="tv-apac.ewtn">
+    <title>Ireland’s Footprint in Rome</title>
+    <desc>In this EWTN News special, Colm Flynn explores the enduring ties between Ireland and the Eternal City, uncovers lesser-known Irish connections, and examines what remains of Ireland’s spiritual footprint in Rome today.</desc>
+  </programme>
+  <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="tv-apac.ewtn">
+    <title>Women of Grace</title>
+    <sub-title>Christmas Memories &amp; Moments With Fr. Joseph Tuscan, OFM Cap.</sub-title>
+    <desc>Fr. Joseph Tuscan, OFM Cap., shares how a familiar carol, a fragrant holiday dinner, and Midnight Mass transport him to times, places, and people who made his Christmases special.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/women-of-grace-WGR.jpg" />
+  </programme>
+  <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="tv-apac.ewtn">
+    <title>EWTN Bookmark</title>
+    <sub-title>Great Books for Good Men</sub-title>
+    <desc>Doug Keck sits with Joseph Pearce, Visiting Professor at Ave Maria University, to discuss his book "Great Books for Good Men" and the inspiring vision of true manhood it offers.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/ewtn-bookmark-BOO.jpg" />
+  </programme>
+  <programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="tv-apac.ewtn">
+    <title>Healing the Culture: a Pro-Life Philosophy</title>
+    <sub-title>Suffering, Part 2</sub-title>
+    <desc>Father Spitzer describes how suffering leads people to move beyond themselves.</desc>
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="tv-apac.ewtn">
+    <title>Vaticano</title>
+    <sub-title>The Sacred Sounds of Christmas</sub-title>
+    <desc>Presenting the latest news from the Vatican with excerpts and analysis of the Holy Father’s recent audiences and writings, newsmaker interviews, highlights of recent events, and feature segments- all from the heart of the Universal Church.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-EVA.jpg" />
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="tv-apac.ewtn">
+    <title>The Mysteries of the Rosary the Joyful Mysteries</title>
+    <sub-title>A Sweet Exchange</sub-title>
+    <desc>St. John Paul II urges a revival of the Rosary in Christian families to counter the effects of a world in crisis. Mark Hartfiel stresses why our communities need a daily Rosary.</desc>
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101063000 +0000" channel="tv-apac.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101063000 +0000" stop="20270101073000 +0000" channel="tv-apac.ewtn">
+    <title>Franciscan First Friday Holy Hour</title>
+    <desc>Beautiful hymns and a Consecration to the Sacred Heart of Jesus make this Franciscan First Friday Holy Hour a wonderful opportunity to grow in your own personal devotion to our Lord.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/franciscan-first-friday-holy-hour-381-387763.jpg" />
+  </programme>
+  <programme start="20270101073000 +0000" stop="20270101080000 +0000" channel="tv-apac.ewtn">
+    <title>At Home With Jim and Joy</title>
+    <sub-title>Reflections on 2026 Guests, Pt. 2</sub-title>
+    <desc>Jim and Joy conclude their 2026 Year in Review, sharing favorite moments from creative leaders in the pro-life movement and musical artists who communicate the Faith through song.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/at-home-with-jim-and-joy-HJJ.jpg" />
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101084500 +0000" channel="tv-apac.ewtn">
+    <title>Seeking Beauty</title>
+    <sub-title>Subiaco</sub-title>
+    <desc>While visiting Subiaco, David Henrie finds how stillness awakens the soul and inspires new ways of seeing beauty as he explores mountain monasteries and meets contemporary artists.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/subiaco-SEB26005.jpg" />
+  </programme>
+  <programme start="20270101084500 +0000" stop="20270101090000 +0000" channel="tv-apac.ewtn">
+    <title>Art of Faith with Fr. Patrick Van Der Vorst</title>
+    <sub-title>The Art of Remembrance (Remembrance Sunday 2025)</sub-title>
+    <desc>For Remembrance Sunday, Fr. Patrick visits Brookwood War Cemetery in Surrey to explore how art, music and faith help us remember and honor those lost in the great sacrifice of war.</desc>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="tv-apac.ewtn">
+    <title>Holy Mass on the Solemnity of Mary, Mother of God</title>
+    <sub-title>Solemnity of Mary, Mother of God</sub-title>
+    <desc>Pope Leo XIV presides at Mass in St. Peter's Basilica for the Solemnity of Mary and the 60th World Day of Peace, whose theme addresses moral limits on military technology and AI.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="tv-apac.ewtn">
+    <title>Ireland’s Footprint in Rome</title>
+    <desc>In this EWTN News special, Colm Flynn explores the enduring ties between Ireland and the Eternal City, uncovers lesser-known Irish connections, and examines what remains of Ireland’s spiritual footprint in Rome today.</desc>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="tv-apac.ewtn">
+    <title>Special Angelus With Pope Leo XIV: On the Solemnity of Mary, Mother of God</title>
+    <desc>From St. Peter's Square in Rome.</desc>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101123000 +0000" channel="tv-apac.ewtn">
+    <title>Mother Angelica Live Classics</title>
+    <sub-title>01/04/11 It's a New Year</sub-title>
+    <desc>Mother Angelica rings in the New Year with a special  message: forgiveness for sins of the past year and to give thanks to God.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/mother-angelica-live-classics-MA9.jpg" />
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="tv-apac.ewtn">
+    <title>Images of Mary</title>
+    <sub-title>Mother of God</sub-title>
+    <desc>Mary, the Mother of God who sacrifices for her Divine Son. She is able to detach herself from her Son whom she loves so much. Once again, she trusts God to take care of everything. We need to follow her example.</desc>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101143000 +0000" channel="tv-apac.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="tv-apac.ewtn">
+    <title>Catholics Come Home</title>
+    <sub-title>Great Grandma Rediscovers Church Family</sub-title>
+    <desc>Judy Behrens, a 77-year-old divorcee and grandmother, tells how she came home to the Catholic faith upon seeing her son-in-law and nine family members return to the Church on "Catholics Come Home." Hosted by Tom Peterson.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/catholics-come-home-HM5.jpg" />
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101163000 +0000" channel="tv-apac.ewtn">
+    <title>The Catholic University of America's Christmas Concert</title>
+    <desc>Experience the beautiful blend of angelic voices invoking the spirit of the Christmas Season as The Catholic University of America presents their annual Christmas Concert.</desc>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="tv-apac.ewtn">
+    <title>Rosary for Life</title>
+    <desc>Rosary service in Irondale Chapel.</desc>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="tv-apac.ewtn">
+    <title>Called to Communion With Dr. David Anders</title>
+    <sub-title>The Incarnation</sub-title>
+    <desc>Dr. Anders answers caller questions about the Incarnation, Hebrews 10:5-10, the word "brother" in Scripture, how Mary hears prayers, and why Thomas could touch the risen Jesus.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/Called-to-Communion-With-Dr-David-Anders-CLC.jpg" />
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="tv-apac.ewtn">
     <title>Living Divine Mercy</title>
-    <sub-title>Fr. Chris Explains the Hidden Life of the Holy Family, Pt. 3</sub-title>
-    <desc>Fr. Chris concludes the series on the hidden life of the Holy Family, fittingly airing on Christmas Eve, as told by four Catholic mystics including Bl. Anne Catherine Emmerich.</desc>
+    <desc>Fr. Chris Alar, M.I.C. helps viewers get a better understanding of the Divine Mercy message, and shares powerful, real life examples of people who live Divine Mercy in their every day lives.</desc>
     <icon src="https://www.ewtn.com/img/tv/highlights/LDI.jpg" />
   </programme>
-  <programme start="20261225003000 +0000" stop="20261225020000 +0000" channel="tv-afas.ewtn">
-    <title>Life of Christ</title>
-    <sub-title>Savior (the) Ep:  00001</sub-title>
-    <desc>Shot entirely in Spain, a docudrama  highlighting the events told in the Joyful Mysteries of the Holy Rosary.</desc>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="tv-apac.ewtn">
+    <title>Where God Weeps</title>
+    <sub-title>Way of the Cross in the Conflict in the Amara Region in Ethiopia</sub-title>
+    <desc>Join Mark Riedemann and Bishop Christos Matheos Semahun to explore the diocese of Bahir Dar-Dessie in one of Africa’s poorest countries which still struggles to recover from war.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/where-god-weeps-WHG.jpg" />
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="tv-afas.ewtn">
-    <title>Fowler Sisters: Christmas Gift</title>
-    <desc>The Fowler Sisters present a musical gift celebrating the birth of Christ.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/fowler-sisters-christmas-gift-381-182393.jpg" />
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="tv-afas.ewtn">
-    <title>Choral Meditations on the Nativity</title>
-    <desc>The Nativity of Jesus is brought to life through a series of profound choral meditations at the Basilica of the National Shrine of the Immaculate Conception in Washington, D.C.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/choral-meditations-on-the-nativity-CHN.jpg" />
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225050000 +0000" channel="tv-afas.ewtn">
-    <title>Solemn Mass of Christmas Eve - (BNSIC)</title>
-    <sub-title>Solemn Mass of Christmas Eve</sub-title>
-    <desc>Live from the Basilica of the National Shrine of the Immaculate Conception, Washington, DC, USA.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-christmas-eve-bnsic-SCE.jpg" />
-  </programme>
-  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="tv-afas.ewtn">
-    <title>Christmas Meditations</title>
-    <sub-title>Christmas Meditations Ep:  00009</sub-title>
-    <desc>Fr. Arellano reflects on being open to the real presence of the Eucharistic Lord during the Christmas season.</desc>
-  </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="tv-afas.ewtn">
-    <title>Christmas Matins From Bavaria</title>
-    <desc>This acapella concert, featuring the singing Seminarians of Wigratzbad, captures the wonder and warmth of the Nativity of Christ, and transports the viewer into an ancient world, reminiscent of the chanting monks of old.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/christmas-matins-from-bavaria-381-376850.jpg" />
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225084000 +0000" channel="tv-afas.ewtn">
-    <title>Midnight Mass From the Holy Land</title>
-    <desc>Celebrate the Solemnity of the Nativity with Holy Mass, offered in the sacred land where Jesus was born, as the Church honors the most joyful and holy mystery of the Incarnation.</desc>
-  </programme>
-  <programme start="20261225084000 +0000" stop="20261225090000 +0000" channel="tv-afas.ewtn">
-    <title>Art of Faith with Fr. Patrick Van Der Vorst</title>
-    <sub-title>A Christmas Tree in Stained Glass: Unveiling the Jesse Window (Christmas 2025)</sub-title>
-    <desc>Fr. Patrick explores London's Farm Street Church and its radiant Jesse Window, a stained-glass meditation on salvation history, rooted in prophecy and fulfilled in Mary and Christ.</desc>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225103000 +0000" channel="tv-afas.ewtn">
-    <title>Solemn Mass of the Nativity of the Lord</title>
-    <desc>From St Peter's Basilica in Rome.</desc>
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="tv-afas.ewtn">
-    <title>An EWTN Holy Land Experience</title>
-    <sub-title>An EWTN Holy Land Experience: Christmas</sub-title>
-    <desc>Delve into the mystery of Incarnation as Fr. Joseph and Fr. Mark journey to sites throughout Bethlehem for an unforgettable Christmas experience.</desc>
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="tv-afas.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
-  </programme>
-  <programme start="20261225113000 +0000" stop="20261225124500 +0000" channel="tv-afas.ewtn">
-    <title>In Concert: Sing Noel! a Christmas Concert</title>
-    <desc>From Ottawa, Canada, the Thirteen Strings Candlelight Orchestra and the Seventeen Voyces choir perform Fantasia on Christmas Carols and the Christmas Oratorio; French Noels sung by the Children’s Choir from the Ecole Secondaire De la Salle.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/in-concert-sing-noel-a-christmas-concert-381-289380.jpg" />
-  </programme>
-  <programme start="20261225124500 +0000" stop="20261225130000 +0000" channel="tv-afas.ewtn">
-    <title>Into the Breach: the Mission of the Family</title>
-    <sub-title>Creating a Legacy of Faith</sub-title>
-    <desc>In a world that doesn’t value Christian ideals, how can we raise spiritually strong children? Discover what can instill an authentic desire in our children to deepen their Faith.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/creating-a-legacy-of-faith-IBM24005.jpg" />
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225143000 +0000" channel="tv-afas.ewtn">
-    <title>Solemn Mass of Christmas - EWTN</title>
-    <sub-title>Solemn Mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
-  </programme>
-  <programme start="20261225143000 +0000" stop="20261225145000 +0000" channel="tv-afas.ewtn">
+  <programme start="20270101190000 +0000" stop="20270101192000 +0000" channel="tv-apac.ewtn">
     <title>Chaplet of Divine Mercy</title>
     <desc>From the chapel of the National Shrine of the Divine Mercy in Stockbridge, Massachusetts.</desc>
     <icon src="https://www.ewtn.com/img/tv/highlights/MCH19002.jpg" />
   </programme>
-  <programme start="20261225145000 +0000" stop="20261225150000 +0000" channel="tv-afas.ewtn">
+  <programme start="20270101192000 +0000" stop="20270101193000 +0000" channel="tv-apac.ewtn">
     <title>Live Adoration From EWTN Chapel</title>
     <desc>From Our Lady of the Angels Chapel in Irondale, AL.</desc>
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225162000 +0000" channel="tv-afas.ewtn">
-    <title>Radiating Joy- the Michelle Duppong Story</title>
-    <desc>A moving documentary on Servant of God, Michelle Duppong, who bore witness to heroic Christian suffering, and embodied passion for others to be transformed by the love of Christ.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/radiating-joy-the-michelle-duppong-story-381-390735.jpg" />
+  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="tv-apac.ewtn">
+    <title>Grab Your Catechism With Fr. Connor</title>
+    <sub-title>The Lord's Prayer</sub-title>
+    <desc>Fr. Charles Connor reveals how the “The Lord’s Prayer” summarizes the entirety of the Gospel and why it is the fundamental Christian prayer.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/Grab-Your-Catechism-With-Fr-Connor-GYC.jpg" />
   </programme>
-  <programme start="20261225162000 +0000" stop="20261225163000 +0000" channel="tv-afas.ewtn">
-    <title>Shawn’s Eyes</title>
-    <desc>Documentary on Shawn Riney, a man born with Down Syndrome, and how his life touches the hearts of families who know him.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/shawns-eyes-381-310406.jpg" />
+  <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="tv-apac.ewtn">
+    <title>The First Saturdays for Kids</title>
+    <desc>Sister Lucia teaches four children the importance of the First Saturday devotion, and the four steps necessary for fulfilling her request in this animated special.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/the-first-saturdays-for-kids-381-338870.jpg" />
   </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="tv-afas.ewtn">
-    <title>Rosary in French</title>
-    <sub-title>Joyful Mysteries</sub-title>
-    <desc>The Joyful Mysteries of the Annunciation, Visitation, Nativity, Presentation and Finding and its graces and virtues.</desc>
+  <programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="tv-apac.ewtn">
+    <title>My Time With Jesus</title>
+    <sub-title>Christmas Special</sub-title>
+    <desc>Father Luis helps Christine, Eva, Enrique and Joseph to finish off the Nativity scene in the parish.  The children travel with their imaginations to the original Bethlehem and contemplate the Birth of Jesus.</desc>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="tv-afas.ewtn">
-    <title>Amour Et Purete</title>
-    <sub-title>A Baptized Love</sub-title>
-    <desc>One can be responsible for feelings, by responding in harmony with what one knows to be good. This having been accomplished, one must also continually ask for God's help and grace.</desc>
+  <programme start="20270101210000 +0000" stop="20270101223000 +0000" channel="tv-apac.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
   </programme>
-  <programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="tv-afas.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
+  <programme start="20270101223000 +0000" stop="20270102013000 +0000" channel="tv-apac.ewtn">
+    <title>Seek 2027</title>
+    <sub-title>Opening Mass &amp; Keynote Session</sub-title>
+    <desc>Chris Stefanick and Fr. John Burns will give the keynotes.</desc>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="tv-afas.ewtn">
-    <title>Feasts &amp; Seasons - the Year ‘Round</title>
-    <sub-title>Christmas &amp; Epiphany</sub-title>
-    <desc>Joanna Bogle shares some of her favorite crafts and traditions that help keep the true meaning and spirit of Christmas.</desc>
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225200000 +0000" channel="tv-afas.ewtn">
-    <title>Solemn Mass of Christmas - EWTN</title>
-    <sub-title>Solemn Mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
-  </programme>
-  <programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="tv-afas.ewtn">
-    <title>St. Joseph- Our Spiritual Father</title>
-    <desc>His is one of the most incredible lives in human history. Leading experts and theologians provide first-hand testimonials about the influence of St. Joseph, a figure whose spiritual fatherhood remains open to us all.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/st-joseph-our-spiritual-father-381-377838.jpg" />
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261225221500 +0000" channel="tv-afas.ewtn">
-    <title>In Concert: Sing Noel! a Christmas Concert</title>
-    <desc>From Ottawa, Canada, the Thirteen Strings Candlelight Orchestra and the Seventeen Voyces choir perform Fantasia on Christmas Carols and the Christmas Oratorio; French Noels sung by the Children’s Choir from the Ecole Secondaire De la Salle.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/in-concert-sing-noel-a-christmas-concert-381-289380.jpg" />
-  </programme>
-  <programme start="20261225221500 +0000" stop="20261225223000 +0000" channel="tv-afas.ewtn">
-    <title>Into the Breach: the Mission of the Family</title>
-    <sub-title>Creating a Legacy of Faith</sub-title>
-    <desc>In a world that doesn’t value Christian ideals, how can we raise spiritually strong children? Discover what can instill an authentic desire in our children to deepen their Faith.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/creating-a-legacy-of-faith-IBM24005.jpg" />
-  </programme>
-  <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="tv-afas.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
-  </programme>
-  <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="tv-afas.ewtn">
-    <title>The Carlow Choir Presents: Joy to the World</title>
-    <desc>Enjoy the sounds of the season in this delightful Christmas program from The Carlow Choir.</desc>
-  </programme>
-  <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="tv-afas.ewtn">
-    <title>Amour Et Purete</title>
-    <sub-title>A Baptized Love</sub-title>
-    <desc>One can be responsible for feelings, by responding in harmony with what one knows to be good. This having been accomplished, one must also continually ask for God's help and grace.</desc>
-  </programme>
+  <channel id="tv-afas.ewtn">
+    <display-name>EWTN Africa/Asia</display-name>
+  </channel>
   <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="tv-afas.ewtn">
     <title>Journey Home</title>
     <sub-title>Rachel Lu</sub-title>
@@ -5511,168 +5387,158 @@
     <title>Biélorussie - Les graines de la foi</title>
     <desc>Le sanctuaire national de Notre-Dame de Budslav - célèbre pour ses miracles et le patron de la Biélorussie - était et continue d'être le sanctuaire national des fidèles orthodoxes et catholiques biélorusses. Avec la chute du rideau de fer dans les années 1990, Budslav a connu un renouveau et les 30 à 40 visiteurs sous le communisme sont devenus un flot de milliers de personnes visitant le sanctuaire chaque année, reflétant le retour plus large à la foi en Biélorussie.</desc>
   </programme>
-  <channel id="tv-eu.ewtn">
-    <display-name>EWTN Europe</display-name>
-  </channel>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="tv-eu.ewtn">
-    <title>Chaplet of St. Michael</title>
-    <desc>Mother Angelica and the Nuns of Our Lady of the Angels Monastery ask for the intercession of the Prince of the Heavenly Hosts and the nine Choirs of Angels, as they pray the chaplet of St. Michael.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/chaplet-of-st-michael-381-123265.jpg" />
+  <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="tv-afas.ewtn">
+    <title>Giving God the Love We Should</title>
+    <desc>Justin Cardinal Rigali discusses why the Church believes the Total Consecration is one of the most important ways to fulfill your life’s purpose.</desc>
   </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="tv-eu.ewtn">
+  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="tv-afas.ewtn">
+    <title>Images of Mary</title>
+    <sub-title>Mother of God</sub-title>
+    <desc>Mary, the Mother of God who sacrifices for her Divine Son. She is able to detach herself from her Son whom she loves so much. Once again, she trusts God to take care of everything. We need to follow her example.</desc>
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="tv-afas.ewtn">
     <title>Mary, Mother of God</title>
     <sub-title>Mary, Woman of Spirit in the Word</sub-title>
     <desc>Dr. Dolores Grier offers a reflection on the Virgin Mary as Woman of Spirit in the Word, who at once prepares Jesus for the Cross and follows Him there as the perfect disciple.</desc>
     <icon src="https://www.ewtn.com/img/tv/highlights/mary-woman-of-spirit-in-the-word-MMG02601.jpg" />
   </programme>
-  <programme start="20261225010000 +0000" stop="20261225023000 +0000" channel="tv-eu.ewtn">
-    <title>Path of the Messiah</title>
-    <sub-title>Path of the Messiah, Part 1</sub-title>
-    <desc>Hosts Raymond Arroyo and Jeff Cavins travel through the Holy Land as they retrace the footsteps of Our Lord. Part One begins this dramatic and beautiful journey into Christ's homeland and reflections on the Messiah's mission and ministry.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/path-of-the-messiah-part-1-POT02001.jpg" />
+  <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="tv-afas.ewtn">
+    <title>Mary, Mother of God</title>
+    <sub-title>Mary, Wife of St. Joseph</sub-title>
+    <desc>Dr. Dolores Grier offers a reflection on the Virgin Mary in her role as the wife of St. Joseph, and how as the heart of the Holy Family she is the perfect model for mothers and wives.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/mary-wife-of-st-joseph-MMG02602.jpg" />
   </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="tv-eu.ewtn">
-    <title>Choral Meditations on the Nativity</title>
-    <desc>The Nativity of Jesus is brought to life through a series of profound choral meditations at the Basilica of the National Shrine of the Immaculate Conception in Washington, D.C.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/choral-meditations-on-the-nativity-CHN.jpg" />
+  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="tv-afas.ewtn">
+    <title>Called to Communion With Dr. David Anders</title>
+    <sub-title>The Incarnation</sub-title>
+    <desc>Dr. Anders answers caller questions about the Incarnation, Hebrews 10:5-10, the word "brother" in Scripture, how Mary hears prayers, and why Thomas could touch the risen Jesus.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/Called-to-Communion-With-Dr-David-Anders-CLC.jpg" />
   </programme>
-  <programme start="20261225030000 +0000" stop="20261225050000 +0000" channel="tv-eu.ewtn">
-    <title>Solemn Mass of Christmas Eve - (BNSIC)</title>
-    <sub-title>Solemn Mass of Christmas Eve</sub-title>
-    <desc>Live from the Basilica of the National Shrine of the Immaculate Conception, Washington, DC, USA.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-christmas-eve-bnsic-SCE.jpg" />
+  <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="tv-afas.ewtn">
+    <title>Ireland’s Footprint in Rome</title>
+    <desc>In this EWTN News special, Colm Flynn explores the enduring ties between Ireland and the Eternal City, uncovers lesser-known Irish connections, and examines what remains of Ireland’s spiritual footprint in Rome today.</desc>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225051800 +0000" channel="tv-eu.ewtn">
-    <title>The Holy Land Rosary</title>
-    <sub-title>Sorrowful Mysteries</sub-title>
-    <desc>Fr. Mitch Pacwa leads the Sorrowful Mysteries of the Rosary from the actual holy sites and shrines where they took place, bringing the Gospels to life and offering a deeper understanding of the Rosary meditations.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/holy-land-rosary-HLR.jpg" />
+  <programme start="20270101033000 +0000" stop="20270101044500 +0000" channel="tv-afas.ewtn">
+    <title>Daily Mass</title>
+    <desc>The Franciscan Missionaries of the Eternal Word celebrate Mass from the Our Lady of Angels Chapel in Irondale, AL. (LIVE DAILY at 8 am Eastern)</desc>
   </programme>
-  <programme start="20261225051800 +0000" stop="20261225053000 +0000" channel="tv-eu.ewtn">
-    <title>The Litany of the Most Precious Blood of Jesus</title>
-    <desc>Join the Franciscan Missionaries of the Eternal Word at the Shrine of the Most Blessed Sacrament in Hanceville, Alabama, as they recite this beautiful prayer in honor of the Precious Blood of Jesus shed for our salvation.</desc>
+  <programme start="20270101044500 +0000" stop="20270101050000 +0000" channel="tv-afas.ewtn">
+    <title>Into the Breach: the Mission of the Family</title>
+    <sub-title>Creating a Legacy of Faith</sub-title>
+    <desc>In a world that doesn’t value Christian ideals, how can we raise spiritually strong children? Discover what can instill an authentic desire in our children to deepen their Faith.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/creating-a-legacy-of-faith-IBM24005.jpg" />
   </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="tv-eu.ewtn">
-    <title>Christmas Meditations</title>
-    <sub-title>Christmas Meditations Ep:  00009</sub-title>
-    <desc>Fr. Arellano reflects on being open to the real presence of the Eucharistic Lord during the Christmas season.</desc>
+  <programme start="20270101050000 +0000" stop="20270101063000 +0000" channel="tv-afas.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
   </programme>
-  <programme start="20261225060000 +0000" stop="20261225084000 +0000" channel="tv-eu.ewtn">
-    <title>Midnight Mass From the Holy Land</title>
-    <desc>Celebrate the Solemnity of the Nativity with Holy Mass, offered in the sacred land where Jesus was born, as the Church honors the most joyful and holy mystery of the Incarnation.</desc>
+  <programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="tv-afas.ewtn">
+    <title>Healing the Culture: a Pro-Life Philosophy</title>
+    <sub-title>Suffering, Part 2</sub-title>
+    <desc>Father Spitzer describes how suffering leads people to move beyond themselves.</desc>
   </programme>
-  <programme start="20261225084000 +0000" stop="20261225090000 +0000" channel="tv-eu.ewtn">
-    <title>Art of Faith with Fr. Patrick Van Der Vorst</title>
-    <sub-title>A Christmas Tree in Stained Glass: Unveiling the Jesse Window (Christmas 2025)</sub-title>
-    <desc>Fr. Patrick explores London's Farm Street Church and its radiant Jesse Window, a stained-glass meditation on salvation history, rooted in prophecy and fulfilled in Mary and Christ.</desc>
+  <programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="tv-afas.ewtn">
+    <title>The Mysteries of the Rosary the Joyful Mysteries</title>
+    <sub-title>The Nativity of Our Lord</sub-title>
+    <desc>Examining the Nativity of Our Lord as an act of profound humility, Mark Hartfiel observes our longing for union with God and the surprising reality that God longs for us even more.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/the-nativity-of-our-lord-MRJ24004.jpg" />
   </programme>
-  <programme start="20261225090000 +0000" stop="20261225103000 +0000" channel="tv-eu.ewtn">
-    <title>Solemn Mass of the Nativity of the Lord</title>
-    <desc>From St Peter's Basilica in Rome.</desc>
+  <programme start="20270101073000 +0000" stop="20270101083000 +0000" channel="tv-afas.ewtn">
+    <title>The Catholic University of America's Christmas Concert</title>
+    <desc>Experience the Catholic University of America's annual Christmas Concert, featuring a brilliant and heartwarming blend of angelic voices and the wonderful sounds of the season.</desc>
   </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="tv-eu.ewtn">
-    <title>Living Divine Mercy</title>
-    <sub-title>Fr. Chris Explains the Hidden Life of the Holy Family, Pt. 3</sub-title>
-    <desc>Fr. Chris concludes the series on the hidden life of the Holy Family, fittingly airing on Christmas Eve, as told by four Catholic mystics including Bl. Anne Catherine Emmerich.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/LDI.jpg" />
+  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="tv-afas.ewtn">
+    <title>Feasts &amp; Seasons - the Year ‘Round</title>
+    <sub-title>Christmas &amp; Epiphany</sub-title>
+    <desc>Joanna Bogle shares some of her favorite crafts and traditions that help keep the true meaning and spirit of Christmas.</desc>
   </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="tv-eu.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
+  <programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="tv-afas.ewtn">
+    <title>Solemnity of Mary, Mother of God</title>
+    <sub-title>Holy Mass on the Solemnity of Mary, Mother of God</sub-title>
+    <desc>On the Solemnity of Mary, Mother of God, Pope Leo XIV presides at Holy Mass in St. Peter’s Basilica on the occasion of World Day Peace.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemnity-of-mary-mother-of-god-SMM.jpg" />
   </programme>
-  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="tv-eu.ewtn">
-    <title>Word Is Born: Christmas With the Louisville Chorus</title>
-    <desc>The Louisville Chorus celebrates the sounds of the season in this special presentation of Christmas favorites.  The choir performs in the historic Saint Martin of Tours Church in Louisville, Kentucky.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/word-is-born-christmas-with-the-louisville-chorus-381-185090.jpg" />
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="tv-afas.ewtn">
+    <title>Mary, Mother of God</title>
+    <desc>Fr. Benedict Groeschel offers an insightful meditation on Mary as the Mother of God, Mother of the Church, and our Mother, using Sacred Scripture and the writing of the saints as his foundation.</desc>
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225122000 +0000" channel="tv-eu.ewtn">
-    <title>Chaplet of Divine Mercy</title>
-    <desc>From the chapel of the National Shrine of the Divine Mercy in Stockbridge, Massachusetts.</desc>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="tv-afas.ewtn">
+    <title>Special Angelus With Pope Leo XIV: On the Solemnity of Mary, Mother of God</title>
+    <desc>From St. Peter's Square in Rome.</desc>
   </programme>
-  <programme start="20261225122000 +0000" stop="20261225123000 +0000" channel="tv-eu.ewtn">
-    <title>Reflections With Fr. Leo Clifford</title>
-    <sub-title>Our Father</sub-title>
-    <desc>Father Leo Clifford reflects on the glory of the Our Father.</desc>
-  </programme>
-  <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="tv-eu.ewtn">
-    <title>The Holy Rosary With Mother Angelica</title>
-    <sub-title>Sorrowful Mysteries</sub-title>
-    <desc>Mother Angelica and the Poor Clares of Perpetual Adoration recite the Sorrowful Mysteries of the Rosary from the Shrine of the Most Blessed Sacrament in Hanceville, Alabama.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/The-Holy-Rosary-With-Mother-Angelica-HRM13002.jpg" />
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225143000 +0000" channel="tv-eu.ewtn">
-    <title>Solemn Mass of Christmas - EWTN</title>
-    <sub-title>Solemn Mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
-  </programme>
-  <programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="tv-eu.ewtn">
-    <title>Christopher Classic Christmas</title>
-    <desc>The Christophers' founder Father James Keller, M. M. joins Snooky Lanson, June Valli, Mario Lanza, Rosalind Russell and Danny Thomas for a celebration of the Christmas season.</desc>
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225152000 +0000" channel="tv-eu.ewtn">
-    <title>Chaplet of Divine Mercy</title>
-    <desc>From the chapel of the National Shrine of the Divine Mercy in Stockbridge, Massachusetts.</desc>
-  </programme>
-  <programme start="20261225152000 +0000" stop="20261225153000 +0000" channel="tv-eu.ewtn">
-    <title>Live Adoration From EWTN Chapel</title>
-    <desc>From Our Lady of the Angels Chapel in Irondale, AL.</desc>
-  </programme>
-  <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="tv-eu.ewtn">
-    <title>The First Christmas</title>
-    <desc>A colorful, animated production, narrated by Christopher Plummer, that tells the traditional story of the birth of Jesus.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/the-first-christmas-381-173884.jpg" />
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="tv-eu.ewtn">
-    <title>Savoring Our Faith</title>
-    <sub-title>Christmas</sub-title>
-    <desc>Fr. Leo Patalinghug prepares a feast for the body, mind and spirit in this special Christmas episode of his popular series. Celebrate Jesus’ birth with succulent dishes and a reminder of the occasion’s real gift.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/savoring-our-faith-SV1.jpg" />
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="tv-eu.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225183000 +0000" channel="tv-eu.ewtn">
-    <title>Solemn Mass of Christmas Day (BNSIC)</title>
-    <desc>The Solemn Mass of Christmas Day is offered at the Basilica of the National Shrine of the Immaculate Conception in Washington, D.C., as the Church rejoices in the Incarnate Word.</desc>
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="tv-eu.ewtn">
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="tv-afas.ewtn">
     <title>An EWTN Holy Land Experience</title>
     <sub-title>An EWTN Holy Land Experience: Christmas</sub-title>
     <desc>Delve into the mystery of Incarnation as Fr. Joseph and Fr. Mark journey to sites throughout Bethlehem for an unforgettable Christmas experience.</desc>
   </programme>
-  <programme start="20261225190000 +0000" stop="20261225203000 +0000" channel="tv-eu.ewtn">
-    <title>Solemn Mass of the Nativity of the Lord</title>
-    <desc>From St Peter's Basilica in Rome.</desc>
+  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="tv-afas.ewtn">
+    <title>Rosary, the-Spiritual Sword of Our Lady</title>
+    <desc>Fr. Donald Calloway looks at the history of the rosary, its victories and its champions, in a presentation that will make you want to unsheath your spiritual sword, and take up the battle against evil.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/rosary-the-spiritual-sword-of-our-lady-381-361728.jpg" />
   </programme>
-  <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="tv-eu.ewtn">
-    <title>Urbi Et Orbi:  Message and Blessing</title>
-    <sub-title>Urbi Et Orbi: Message and Blessing: Christmas</sub-title>
-    <desc>On this holy Christmas Day, the Church receives a cherished gift of faith. His Holiness Leo XIV delivers his Urbi et Orbi message and bestows his apostolic blessing upon the world.</desc>
+  <programme start="20270101130000 +0000" stop="20270101143000 +0000" channel="tv-afas.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="tv-eu.ewtn">
-    <title>The Mysteries of the Rosary the Joyful Mysteries</title>
-    <sub-title>The Presentation in the Temple</sub-title>
-    <desc>Mark Hartfiel points to St. John Paul II’s take on the Joyful Mysteries and how the last two decades signals the future. Discover the most important gift made at the Presentation.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/the-presentation-in-the-temple-MRJ24005.jpg" />
+  <programme start="20270101143000 +0000" stop="20270101153000 +0000" channel="tv-afas.ewtn">
+    <title>Franciscan First Friday Holy Hour</title>
+    <desc>Beautiful hymns and a Consecration to the Sacred Heart of Jesus make this Franciscan First Friday Holy Hour a wonderful opportunity to grow in your own personal devotion to our Lord.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/franciscan-first-friday-holy-hour-381-387763.jpg" />
   </programme>
-  <programme start="20261225213000 +0000" stop="20261225225000 +0000" channel="tv-eu.ewtn">
-    <title>Radiating Joy- the Michelle Duppong Story</title>
-    <desc>A moving documentary on Servant of God, Michelle Duppong, who bore witness to heroic Christian suffering, and embodied passion for others to be transformed by the love of Christ.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/radiating-joy-the-michelle-duppong-story-381-390735.jpg" />
+  <programme start="20270101153000 +0000" stop="20270101163000 +0000" channel="tv-afas.ewtn">
+    <title>San Juan Children's Choir Presents: Siempre Navidad</title>
+    <desc>The San Juan Children’s Choir celebrates Christmas with music from around the world; a unique concert expressing the joyful spirit of the holidays in Puerto Rico.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/san-juan-childrens-choir-presents-siempre-navidad-381-182387.jpg" />
   </programme>
-  <programme start="20261225225000 +0000" stop="20261225230000 +0000" channel="tv-eu.ewtn">
-    <title>Shawn’s Eyes</title>
-    <desc>Documentary on Shawn Riney, a man born with Down Syndrome, and how his life touches the hearts of families who know him.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/shawns-eyes-381-310406.jpg" />
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="tv-afas.ewtn">
+    <title>Rosary in French</title>
+    <sub-title>Sorrowful Mysteries</sub-title>
+    <desc>The Agony, Scourging, Crowning with Thorns, Carrying the Cross and Crucifixion help us to accept  pain and perseverance to the very end.</desc>
   </programme>
-  <programme start="20261225230000 +0000" stop="20261226003000 +0000" channel="tv-eu.ewtn">
-    <title>Solemn Mass of Christmas - EWTN</title>
-    <sub-title>Solemn Mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
+  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="tv-afas.ewtn">
+    <title>Amour Et Purete</title>
+    <sub-title>God First</sub-title>
+    <desc>The other deserves to be loved as a child of God. By loving God before loving the other, one takes apparently a longer road, but this longer road ends up being the most direct journey.</desc>
   </programme>
+  <programme start="20270101173000 +0000" stop="20270101183000 +0000" channel="tv-afas.ewtn">
+    <title>Our Father's Plan</title>
+    <sub-title>The Church</sub-title>
+    <desc>Discover the greatest plan of all revealed in Holy Scripture as Scott Hahn and Jeff Cavin unlock a true Catholic understanding of the Bible. Today, they discuss Acts of the Apostles and the establishment of the Church.</desc>
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101200000 +0000" channel="tv-afas.ewtn">
+    <title>Solemnity of Mary, Mother of God</title>
+    <sub-title>Holy Mass on the Solemnity of Mary, Mother of God</sub-title>
+    <desc>On the Solemnity of Mary, Mother of God, Pope Leo XIV presides at Holy Mass in St. Peter’s Basilica on the occasion of World Day Peace.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemnity-of-mary-mother-of-god-SMM.jpg" />
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="tv-afas.ewtn">
+    <title>Living Right With Dr. Ray</title>
+    <sub-title>Living Right With Dr. Ray Celebrating Christmas</sub-title>
+    <desc>Dr. Ray and guests will give tips to help you stay focused on Christ during the sometimes tense and hectic Christmas holidays.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/living-right-with-dr-ray-celebrating-christmas-LRD12014.jpg" />
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="tv-afas.ewtn">
+    <title>Seeking Beauty</title>
+    <sub-title>Venice</sub-title>
+    <desc>Led by shipbuilders, artists, restorers, and musicians, David Henrie encounters enduring traditions and St. Mark’s Basilica’s mosaics, revealing the beautiful fragility of Venice.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/venice-SEB26006.jpg" />
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="tv-afas.ewtn">
+    <title>At Home With Jim and Joy</title>
+    <sub-title>Reflections on 2026 Guests, Pt. 2</sub-title>
+    <desc>Jim and Joy conclude their 2026 Year in Review, sharing favorite moments from creative leaders in the pro-life movement and musical artists who communicate the Faith through song.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/at-home-with-jim-and-joy-HJJ.jpg" />
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270102013000 +0000" channel="tv-afas.ewtn">
+    <title>Seek 2027</title>
+    <sub-title>Opening Mass &amp; Keynote Session</sub-title>
+    <desc>Chris Stefanick and Fr. John Burns will give the keynotes.</desc>
+  </programme>
+  <channel id="tv-eu.ewtn">
+    <display-name>EWTN Europe</display-name>
+  </channel>
   <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="tv-eu.ewtn">
     <title>Star Shall Rise</title>
     <desc>Three wise men traveling to Bethlehem discuss the significance of the star they are following. The drama featuring Raymond Burr provides an unusual perspective on the well-known Magi story.</desc>
@@ -6922,161 +6788,172 @@
     <title>Daily Mass</title>
     <desc>The Franciscan Missionaries of the Eternal Word celebrate Mass from the Our Lady of Angels Chapel in Irondale, AL. (LIVE DAILY at 8 am Eastern)</desc>
   </programme>
+  <programme start="20270101001500 +0000" stop="20270101003000 +0000" channel="tv-eu.ewtn">
+    <title>Into the Breach: the Mission of the Family</title>
+    <sub-title>Creating a Legacy of Faith</sub-title>
+    <desc>In a world that doesn’t value Christian ideals, how can we raise spiritually strong children? Discover what can instill an authentic desire in our children to deepen their Faith.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/creating-a-legacy-of-faith-IBM24005.jpg" />
+  </programme>
+  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="tv-eu.ewtn">
+    <title>Ireland’s Footprint in Rome</title>
+    <desc>In this EWTN News special, Colm Flynn explores the enduring ties between Ireland and the Eternal City, uncovers lesser-known Irish connections, and examines what remains of Ireland’s spiritual footprint in Rome today.</desc>
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101023000 +0000" channel="tv-eu.ewtn">
+    <title>Life on the Rock Cenacolo Christmas Special: Rejoicing in Hope</title>
+    <desc>A glimpse into the daily life of Comunita Cenacolo, a ministry dedicated to healing young adults with addictions. Interviews include coordinators and participants and joyful music performed by Kara Klein and members of Comunita Cenacolo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/life-on-the-rock-cenacolo-christmas-special-rejoicing-in-hope-381-290282.jpg" />
+  </programme>
+  <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="tv-eu.ewtn">
+    <title>Catholic Sphere</title>
+    <desc>Every week host Doug Keck brings on a panel of 3 experts to tackle topics on the minds of Catholics.  From theology to social media, from young parents to the universal church, surround yourself with solid answers as you enter the Catholic Sphere!</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/catholic-sphere-SPH.jpg" />
+  </programme>
+  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="tv-eu.ewtn">
+    <title>Father Spitzer’s Universe</title>
+    <sub-title>Healing the Culture, Pt. 7</sub-title>
+    <desc>Father Spitzer and Doug Keck discuss how all the things we call virtues are intangibles that cannot be measured, and what this truth means for the materialistic view of the world.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/father-spitzers-universe-FSU.jpg" />
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="tv-eu.ewtn">
+    <title>Church and the Poor</title>
+    <sub-title>The Our Father</sub-title>
+    <desc>Father Ho Lung of the Missionaries of the Poor offers an insightful reflection on the “Our Father”, using examples from his daily work with the poor.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/church-and-the-poor-CHP.jpg" />
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="tv-eu.ewtn">
+    <title>Healing the Culture: a Pro-Life Philosophy</title>
+    <sub-title>Suffering, Part 2</sub-title>
+    <desc>Father Spitzer describes how suffering leads people to move beyond themselves.</desc>
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101063000 +0000" channel="tv-eu.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="tv-eu.ewtn">
+    <title>The Mysteries of the Rosary the Joyful Mysteries</title>
+    <sub-title>The Finding in the Temple</sub-title>
+    <desc>Enter into the Mystery of the Finding in the Temple to discover Jesus’ Father’s house in the temple and the holy house at Nazareth. Mark Hartfiel illuminates the true temple.</desc>
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270101074500 +0000" channel="tv-eu.ewtn">
+    <title>Seeking Beauty</title>
+    <sub-title>Subiaco</sub-title>
+    <desc>While visiting Subiaco, David Henrie finds how stillness awakens the soul and inspires new ways of seeing beauty as he explores mountain monasteries and meets contemporary artists.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/subiaco-SEB26005.jpg" />
+  </programme>
+  <programme start="20270101074500 +0000" stop="20270101080000 +0000" channel="tv-eu.ewtn">
+    <title>Art of Faith with Fr. Patrick Van Der Vorst</title>
+    <sub-title>The Art of Remembrance (Remembrance Sunday 2025)</sub-title>
+    <desc>For Remembrance Sunday, Fr. Patrick visits Brookwood War Cemetery in Surrey to explore how art, music and faith help us remember and honor those lost in the great sacrifice of war.</desc>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="tv-eu.ewtn">
+    <title>Ireland’s Footprint in Rome</title>
+    <desc>In this EWTN News special, Colm Flynn explores the enduring ties between Ireland and the Eternal City, uncovers lesser-known Irish connections, and examines what remains of Ireland’s spiritual footprint in Rome today.</desc>
+  </programme>
+  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="tv-eu.ewtn">
+    <title>Mary, Mother of God</title>
+    <sub-title>Mary, Wife of St. Joseph</sub-title>
+    <desc>Dr. Dolores Grier offers a reflection on the Virgin Mary in her role as the wife of St. Joseph, and how as the heart of the Holy Family she is the perfect model for mothers and wives.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/mary-wife-of-st-joseph-MMG02602.jpg" />
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="tv-eu.ewtn">
+    <title>Holy Mass on the Solemnity of Mary, Mother of God</title>
+    <sub-title>Solemnity of Mary, Mother of God</sub-title>
+    <desc>Pope Leo XIV presides at Mass in St. Peter's Basilica for the Solemnity of Mary and the 60th World Day of Peace, whose theme addresses moral limits on military technology and AI.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="tv-eu.ewtn">
+    <title>Living Divine Mercy</title>
+    <desc>Fr. Chris Alar, M.I.C. helps viewers get a better understanding of the Divine Mercy message, and shares powerful, real life examples of people who live Divine Mercy in their every day lives.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/LDI.jpg" />
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="tv-eu.ewtn">
+    <title>Special Angelus With Pope Leo XIV: On the Solemnity of Mary, Mother of God</title>
+    <desc>From St. Peter's Square in Rome.</desc>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101123000 +0000" channel="tv-eu.ewtn">
+    <title>The Catholic University of America's Christmas Concert</title>
+    <desc>Experience the Catholic University of America's annual Christmas Concert, featuring a brilliant and heartwarming blend of angelic voices and the wonderful sounds of the season.</desc>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="tv-eu.ewtn">
+    <title>An EWTN Holy Land Experience</title>
+    <sub-title>An EWTN Holy Land Experience: Christmas</sub-title>
+    <desc>Delve into the mystery of Incarnation as Fr. Joseph and Fr. Mark journey to sites throughout Bethlehem for an unforgettable Christmas experience.</desc>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101143000 +0000" channel="tv-eu.ewtn">
+    <title>Solemn Mass of Reparation From EWTN</title>
+    <desc>On New Year's Day, celebrate the Solemn Mass of Reparation with the Franciscan Missionaries of the Eternal Word, seeking atonement for sins of the past year and beginning anew.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="tv-eu.ewtn">
+    <title>Stations of the Cross</title>
+    <desc>Using St. Alphonsus Liguori's Prayers as a guide, pray the traditional Stations of the Cross aiding your meditation with live-action images from Christ's Passion.</desc>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101152000 +0000" channel="tv-eu.ewtn">
+    <title>Chaplet of Divine Mercy</title>
+    <desc>From the chapel of the National Shrine of the Divine Mercy in Stockbridge, Massachusetts.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/MCH19002.jpg" />
+  </programme>
+  <programme start="20270101152000 +0000" stop="20270101153000 +0000" channel="tv-eu.ewtn">
+    <title>Live Adoration From EWTN Chapel</title>
+    <desc>From Our Lady of the Angels Chapel in Irondale, AL.</desc>
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="tv-eu.ewtn">
+    <title>Truth in the Heart</title>
+    <sub-title>Mary, the Mother of God</sub-title>
+    <desc>Sister Teresa Benedicta, of the Dominican sisters of Mary, Mother of the Eucharist, offers a children’s catechetical lesson on what it means that Mary is the Mother of God (3rd grade level).</desc>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="tv-eu.ewtn">
+    <title>Chaplet of the Seven Sorrows of Mary</title>
+    <desc>Sister Lucia gathers Christine, Eva, Enrique, and Joseph to help them understand the nature of suffering by taking them through the Seven Sorrows of the Blessed Virgin Mary.</desc>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="tv-eu.ewtn">
+    <title>Images of Mary</title>
+    <sub-title>Mother of God</sub-title>
+    <desc>Mary, the Mother of God who sacrifices for her Divine Son. She is able to detach herself from her Son whom she loves so much. Once again, she trusts God to take care of everything. We need to follow her example.</desc>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="tv-eu.ewtn">
+    <title>Giving God the Love We Should</title>
+    <desc>Justin Cardinal Rigali discusses why the Church believes the Total Consecration is one of the most important ways to fulfill your life’s purpose.</desc>
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="tv-eu.ewtn">
+    <title>Mary, Mother of God</title>
+    <desc>Fr. Benedict Groeschel offers an insightful meditation on Mary as the Mother of God, Mother of the Church, and our Mother, using Sacred Scripture and the writing of the saints as his foundation.</desc>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101193000 +0000" channel="tv-eu.ewtn">
+    <title>Holy Mass on the Solemnity of Mary, Mother of God</title>
+    <sub-title>Solemnity of Mary, Mother of God</sub-title>
+    <desc>Pope Leo XIV presides at Mass in St. Peter's Basilica for the Solemnity of Mary and the 60th World Day of Peace, whose theme addresses moral limits on military technology and AI.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="tv-eu.ewtn">
+    <title>Women of Grace</title>
+    <sub-title>Christmas Memories &amp; Moments With Fr. Joseph Tuscan, OFM Cap.</sub-title>
+    <desc>Fr. Joseph Tuscan, OFM Cap., shares how a familiar carol, a fragrant holiday dinner, and Midnight Mass transport him to times, places, and people who made his Christmases special.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/women-of-grace-WGR.jpg" />
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="tv-eu.ewtn">
+    <title>St. Joseph- Our Spiritual Father</title>
+    <desc>His is one of the most incredible lives in human history. Leading experts and theologians provide first-hand testimonials about the influence of St. Joseph, a figure whose spiritual fatherhood remains open to us all.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/st-joseph-our-spiritual-father-381-377838.jpg" />
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="tv-eu.ewtn">
+    <title>Ireland’s Footprint in Rome</title>
+    <desc>In this EWTN News special, Colm Flynn explores the enduring ties between Ireland and the Eternal City, uncovers lesser-known Irish connections, and examines what remains of Ireland’s spiritual footprint in Rome today.</desc>
+  </programme>
+  <programme start="20270101213000 +0000" stop="20270101223000 +0000" channel="tv-eu.ewtn">
+    <title>Saint John- Apostle and Evangelist</title>
+    <desc>An original docudrama on the life and spirituality of John the Evangelist, the apostle who witnessed the Transfiguration of Jesus, stood with Mary at the foot of the Cross, and wrote the Gospel, and Book of Revelation.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/saint-john-apostle-and-evangelist-381-382028.jpg" />
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270102013000 +0000" channel="tv-eu.ewtn">
+    <title>Seek 2027</title>
+    <sub-title>Opening Mass &amp; Keynote Session</sub-title>
+    <desc>Chris Stefanick and Fr. John Burns will give the keynotes.</desc>
+  </programme>
   <channel id="tv-eeuu.ewtn">
     <display-name>EWTN Estados Unidos</display-name>
   </channel>
-  <programme start="20261225000000 +0000" stop="20261225024000 +0000" channel="tv-eeuu.ewtn">
-    <title>Misa del Gallo desde tierra santa</title>
-    <sub-title>Misa del Gallo desde Tierra Santa</sub-title>
-    <desc>En vivo desde Tierra Santa</desc>
-  </programme>
-  <programme start="20261225024000 +0000" stop="20261225030000 +0000" channel="tv-eeuu.ewtn">
-    <title>Las letanías</title>
-    <sub-title>Letanía al Divino Niño Jesús</sub-title>
-    <desc>Letanías de EWTN desde el Santuario del Santísimo Sacramento en Hanceville, Alabama.</desc>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="tv-eeuu.ewtn">
-    <title>Meditaciones corales de Navidad</title>
-    <sub-title>Meditaciones corales de la Natividad</sub-title>
-    <desc>En vivo desde la Basílica de la Inmaculada Concepción en Washington DC.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/choral-meditations-on-the-nativity-CHN.jpg" />
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225053000 +0000" channel="tv-eeuu.ewtn">
-    <title>Solemnidad de la natividad del señor desde Washington, DC.</title>
-    <sub-title>Misa solemne de Nochebuena desde Washington, DC.</sub-title>
-    <desc>Santa Misa de la solemnidad de la Natividad del Señor desde la Basílica de la Inmaculada Comcepción en Washington DC.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-christmas-eve-bnsic-SCE.jpg" />
-  </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="tv-eeuu.ewtn">
-    <title>El Coro de Carlow presenta: Alegría para el Mundo</title>
-    <desc>Goce de las notas de ésta temporada con este programa de Navidad que nos trae el Coro de Carlow.</desc>
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="tv-eeuu.ewtn">
-    <title>Zero AD mesa redonda</title>
-    <desc>Omar Aguilar se sienta a la mesa con el P. Willie Peña, sacerdote y director teatral; Frank Morera, apologista y biblista; y Leo Severino, guionista y productor, para conversar y analizar la película Zero A.D.: El Nacimiento de Cristo.</desc>
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="tv-eeuu.ewtn">
-    <title>La misericordia y el perdón</title>
-    <sub-title>El enfermo, terreno sagrado</sub-title>
-    <desc>La escena de Moisés ante la zarza ardiente en la que Dios le pide a Moisés que se quite las sandalias por estar en terreno sagrado funciona como una metáfora excelente para la actitud que habremos de tener ante el enfermo, ese espacio de fragilidad humana en donde la persona humana se presenta en su máxima debilidad.</desc>
-  </programme>
-  <programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="tv-eeuu.ewtn">
-    <title>Periferias</title>
-    <sub-title>La periferia de la paz</sub-title>
-    <desc>Entrevistas a tres pastores de la Iglesia Colombiana con sus reflexiones sobre los Diálogos de Paz en Colombia con la guerrilla de las FARC, resaltando el papel mediador y reconciliador de la Iglesia.</desc>
-  </programme>
-  <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="tv-eeuu.ewtn">
-    <title>Vaticano</title>
-    <sub-title>Celebrando la Inmaculada Concepción</sub-title>
-    <desc>Esta semana en Vaticano: mientras Roma se prepara para celebrar la solemnidad de la Inmaculada Concepción, exploramos las tradiciones, los movimientos y la música que honran a la Santísima Virgen María. Descubrimos la tradicional coronación anual de la imagen de la Virgen en Roma y visitamos la Milicia de la Inmaculada, fundada por san Maximiliano Kolbe. También conversamos con el superior general de los Marianos de la Inmaculada Concepción sobre la historia del dogma y nos adentramos en la tradición musical mariana de la basílica de Santa María la Mayor.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
-  </programme>
-  <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="tv-eeuu.ewtn">
-    <title>La familia: familia, escuela de virtudes cristianas</title>
-    <sub-title>Fortaleza y reciedumbre</sub-title>
-    <desc>Serie producida gracias al apoyo del IEEE (Instituto Europe de los Estudios de la Educación), grabada en Madrid, España, con especialistas en el tema educativo procedentes de diferentes países. La serie desarrolla el tema de la Familia como Escuela de Virtudes Cristianas.</desc>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225103000 +0000" channel="tv-eeuu.ewtn">
-    <title>Misa solemne de la natividad de Nuestro Señor</title>
-    <sub-title>Solemn mass of the nativity of the Lord</sub-title>
-    <desc>From St Peter's Basilica in Rome.</desc>
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="tv-eeuu.ewtn">
-    <title>El Coro de Carlow presenta: Alegría para el Mundo</title>
-    <desc>Goce de las notas de ésta temporada con este programa de Navidad que nos trae el Coro de Carlow.</desc>
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="tv-eeuu.ewtn">
-    <title>Urbi et orbi,  a la ciudad y el mundo</title>
-    <sub-title>Urbi et orbi: Mensaje y bendición de Navidad</sub-title>
-    <desc>Católicos de todo el mundo se unen con expectación, aguardando el mensaje navideño de esperanza y fe del Papa León XIV.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/urbi-et-orbi-message-and-blessing-UOB.jpg" />
-  </programme>
-  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="tv-eeuu.ewtn">
-    <title>Via crucis</title>
-    <desc>Siga al Señor Jesús en su camino al Calvario a través de este Vía Crucis dramatizado.</desc>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="tv-eeuu.ewtn">
-    <title>Santo Rosario</title>
-    <sub-title>Misterios dolorosos</sub-title>
-    <desc>En los Misterios Dolorosos meditamos sobre la vida de Jesús desde la Oración de Jesús en el Huerto de Getsemaní hasta su Muerte y Crucifixión.</desc>
-  </programme>
-  <programme start="20261225123000 +0000" stop="20261225125000 +0000" channel="tv-eeuu.ewtn">
-    <title>Coronilla de la misericordia divina - latinoamerica</title>
-    <desc>El Padre Luís Eduardo Rodríguez Rodríguez, nos lleva por un viaje alrededor de toda Latinoamérica, rezando la Divina Misericordia.</desc>
-  </programme>
-  <programme start="20261225125000 +0000" stop="20261225130000 +0000" channel="tv-eeuu.ewtn">
-    <title>Las letanías</title>
-    <sub-title>Letanía al Sagrado Corazón de Jesús</sub-title>
-    <desc>Letanías de EWTN desde el Santuario del Santísimo Sacramento en Hanceville, Alabama.</desc>
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225143000 +0000" channel="tv-eeuu.ewtn">
-    <title>Santa Misa de la natividad del señor</title>
-    <sub-title>Solemn mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
-  </programme>
-  <programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="tv-eeuu.ewtn">
-    <title>La primera Navidad</title>
-    <desc>Esta colorida producción animada narra la historia tradicional del nacimiento de Jesús, en el momento en que María y José inician el viaje desde Nazaret a Belén, pasando por el encuentro con el dueño de la posada quien no tiene lugar para ellos pero les proporciona un refugio en un establo donde María da a luz, hasta llegar al anuncio a los pastores, la llegada de los Reyes Magos quienes atraviesan el desierto guiados por la estrella y la presencia de Rebecca, la hija del posadero, y de Daniel, el pastorcillo. Este programa ofrece villancicos tradicionales como Noche de paz, entre otros.</desc>
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="tv-eeuu.ewtn">
-    <title>Zero AD mesa redonda</title>
-    <desc>Omar Aguilar se sienta a la mesa con el P. Willie Peña, sacerdote y director teatral; Frank Morera, apologista y biblista; y Leo Severino, guionista y productor, para conversar y analizar la película Zero A.D.: El Nacimiento de Cristo.</desc>
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="tv-eeuu.ewtn">
-    <title>El Coro de Carlow presenta: Alegría para el Mundo</title>
-    <desc>Goce de las notas de ésta temporada con este programa de Navidad que nos trae el Coro de Carlow.</desc>
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="tv-eeuu.ewtn">
-    <title>Santo Rosario</title>
-    <sub-title>Misterios dolorosos</sub-title>
-    <desc>En los Misterios Dolorosos meditamos sobre la vida de Jesús desde la Oración de Jesús en el Huerto de Getsemaní hasta su Muerte y Crucifixión.</desc>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="tv-eeuu.ewtn">
-    <title>Via crucis</title>
-    <desc>Siga al Señor Jesús en su camino al Calvario a través de este Vía Crucis dramatizado.</desc>
-  </programme>
-  <programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="tv-eeuu.ewtn">
-    <title>Urbi et orbi,  a la ciudad y el mundo</title>
-    <sub-title>Urbi et orbi: Mensaje y bendición de Navidad</sub-title>
-    <desc>Católicos de todo el mundo se unen con expectación, aguardando el mensaje navideño de esperanza y fe del Papa León XIV.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/urbi-et-orbi-message-and-blessing-UOB.jpg" />
-  </programme>
-  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="tv-eeuu.ewtn">
-    <title>Lo mejor de la Madre Angélica</title>
-    <sub-title>Bishop Thomas Doran</sub-title>
-    <desc>La Madre Angélica, fundadora de EWTN, comparte su alegría y amor a Dios con el público. Junto a sus invitados especiales, analiza importantes asuntos sobre la fe y ofrece soluciones prácticas a los problemas que se presentan en la vida.</desc>
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="tv-eeuu.ewtn">
-    <title>Vaticano</title>
-    <sub-title>Celebrando la Inmaculada Concepción</sub-title>
-    <desc>Esta semana en Vaticano: mientras Roma se prepara para celebrar la solemnidad de la Inmaculada Concepción, exploramos las tradiciones, los movimientos y la música que honran a la Santísima Virgen María. Descubrimos la tradicional coronación anual de la imagen de la Virgen en Roma y visitamos la Milicia de la Inmaculada, fundada por san Maximiliano Kolbe. También conversamos con el superior general de los Marianos de la Inmaculada Concepción sobre la historia del dogma y nos adentramos en la tradición musical mariana de la basílica de Santa María la Mayor.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225210000 +0000" channel="tv-eeuu.ewtn">
-    <title>Santa Misa del día de Navidad (BNSIC)</title>
-    <sub-title>La Santa Misa del dia de Navidad  (BNSIC)</sub-title>
-    <desc>En vivo desde el Santuario Nacional de la Basílica de la Inmaculada Concepción en Washington DC.</desc>
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261225223000 +0000" channel="tv-eeuu.ewtn">
-    <title>Santa Misa de la natividad del señor</title>
-    <sub-title>Solemn mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
-  </programme>
-  <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="tv-eeuu.ewtn">
-    <title>La misericordia y el perdón</title>
-    <sub-title>El enfermo, terreno sagrado</sub-title>
-    <desc>La escena de Moisés ante la zarza ardiente en la que Dios le pide a Moisés que se quite las sandalias por estar en terreno sagrado funciona como una metáfora excelente para la actitud que habremos de tener ante el enfermo, ese espacio de fragilidad humana en donde la persona humana se presenta en su máxima debilidad.</desc>
-  </programme>
-  <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="tv-eeuu.ewtn">
-    <title>Ni AM, ni FM, ni mp3</title>
-    <sub-title>Padres ausentes</sub-title>
-    <desc>Julio Tahay, payasito Paz, y Carlos Zetino, Ddoggy, nos recuerdan la importancia vital de la presencia de los padres en la vida de los hijos.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/ni-am-ni-fm-ni-mp3-NNF.jpg" />
-  </programme>
-  <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="tv-eeuu.ewtn">
-    <title>El Coro de Carlow presenta: Alegría para el Mundo</title>
-    <desc>Goce de las notas de ésta temporada con este programa de Navidad que nos trae el Coro de Carlow.</desc>
-  </programme>
   <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="tv-eeuu.ewtn">
     <title>Vaticano</title>
     <sub-title>Las calles, los santuarios y los santos del Papa Francisco</sub-title>
@@ -8247,161 +8124,178 @@
     <desc>Un recorrido por Tierra Santa con reflexiones acerca de la misión y ministerio de Jesús. El documental lo llevará por la tierra natal de Cristo. Conozca el pozo que proveia de agua a la Sagrada Familia, el monte de las Bienaventuranzas y mucho mas.</desc>
     <icon src="https://www.ewtn.com/img/tv/highlights/path-of-the-messiah-part-1-POT02001.jpg" />
   </programme>
-  <channel id="tv-latam.ewtn">
-    <display-name>EWTN Latinoamérica</display-name>
-  </channel>
-  <programme start="20261225000000 +0000" stop="20261225024000 +0000" channel="tv-latam.ewtn">
-    <title>Misa del Gallo desde tierra santa</title>
-    <sub-title>Misa del Gallo desde Tierra Santa</sub-title>
-    <desc>En vivo desde Tierra Santa</desc>
-  </programme>
-  <programme start="20261225024000 +0000" stop="20261225030000 +0000" channel="tv-latam.ewtn">
-    <title>Las letanías</title>
-    <sub-title>Letanía al Divino Niño Jesús</sub-title>
-    <desc>Letanías de EWTN desde el Santuario del Santísimo Sacramento en Hanceville, Alabama.</desc>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="tv-latam.ewtn">
-    <title>Meditaciones corales de Navidad</title>
-    <sub-title>Meditaciones corales de la Natividad</sub-title>
-    <desc>En vivo desde la Basílica de la Inmaculada Concepción en Washington DC.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/choral-meditations-on-the-nativity-CHN.jpg" />
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225053000 +0000" channel="tv-latam.ewtn">
-    <title>Solemnidad de la natividad del señor desde Washington, DC.</title>
-    <sub-title>Misa solemne de Nochebuena desde Washington, DC.</sub-title>
-    <desc>Santa Misa de la solemnidad de la Natividad del Señor desde la Basílica de la Inmaculada Comcepción en Washington DC.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-christmas-eve-bnsic-SCE.jpg" />
-  </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="tv-latam.ewtn">
-    <title>Santo Rosario</title>
-    <sub-title>Misterios dolorosos</sub-title>
-    <desc>En los Misterios Dolorosos meditamos sobre la vida de Jesús desde la Oración de Jesús en el Huerto de Getsemaní hasta su Muerte y Crucifixión.</desc>
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="tv-latam.ewtn">
-    <title>Zero AD mesa redonda</title>
-    <desc>Omar Aguilar se sienta a la mesa con el P. Willie Peña, sacerdote y director teatral; Frank Morera, apologista y biblista; y Leo Severino, guionista y productor, para conversar y analizar la película Zero A.D.: El Nacimiento de Cristo.</desc>
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="tv-latam.ewtn">
-    <title>En la herida está la misión</title>
-    <sub-title>La culpa y la vergüenza</sub-title>
-    <desc>El bienestar de la persona humana está ligado a la correcta interpretación de sus emociones. La sanación interior pasa necesariamente por este proceso. Abordamos la complejidad de las emociones de culpa y vergüenza.</desc>
-  </programme>
-  <programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="tv-latam.ewtn">
-    <title>La Navidad</title>
-    <desc>Este programa presenta la música de Johann Sebastian Bach acompañado por imágenes artísticas clásicas sobre este tiempo del nacimiento del Hijo de Dios, Jesucristo.</desc>
-  </programme>
-  <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="tv-latam.ewtn">
+  <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="tv-eeuu.ewtn">
     <title>Vaticano</title>
-    <sub-title>Celebrando la Inmaculada Concepción</sub-title>
-    <desc>Esta semana en Vaticano: mientras Roma se prepara para celebrar la solemnidad de la Inmaculada Concepción, exploramos las tradiciones, los movimientos y la música que honran a la Santísima Virgen María. Descubrimos la tradicional coronación anual de la imagen de la Virgen en Roma y visitamos la Milicia de la Inmaculada, fundada por san Maximiliano Kolbe. También conversamos con el superior general de los Marianos de la Inmaculada Concepción sobre la historia del dogma y nos adentramos en la tradición musical mariana de la basílica de Santa María la Mayor.</desc>
+    <sub-title>Los sonidos sagrados de la Navidad</sub-title>
+    <desc>Esta semana en Vaticano: Descubrimos cómo la música sacra cobra un significado especial durante la Navidad y se convierte en expresión de la alegría y el asombro ante el nacimiento de Cristo. A través de los conciertos de la Fondazione Pro Musica e Arte Sacra de Roma, conocemos cómo la música puede ser un camino hacia la oración, una forma de alabanza y un medio para transformar los corazones. Como ha recordado el papa León XIV a los fieles: «No hay Navidad sin cantos».</desc>
     <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
   </programme>
-  <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="tv-latam.ewtn">
-    <title>Iglesia en camino, especial de Navidad</title>
-    <desc>Programa que, mediante testimonios y entrevistas, describe la fe devota del pueblo ecuatoriano. La devoción a Nuestra Señora en las diferentes iglesias y diferentes órdenes religiosas que apoyan estas devociones, pero particularmente durante la Navidad.</desc>
+  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="tv-eeuu.ewtn">
+    <title>Los caminos de Jesus</title>
+    <sub-title>Lago de Genesaret</sub-title>
+    <desc>En el lago de Genesaret o mar de Galilea, Jesús obró muchos milagros como la calma de la tempestad y las dos pescas milagrosas. En sus riberas, Jesús llamó a sus primeros discípulos y predicó a la muchedumbre.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/lago-de-genesaret-LCD00004.jpg" />
   </programme>
-  <programme start="20261225090000 +0000" stop="20261225103000 +0000" channel="tv-latam.ewtn">
-    <title>Misa solemne de la natividad de Nuestro Señor</title>
-    <sub-title>Solemn mass of the nativity of the Lord</sub-title>
-    <desc>From St Peter's Basilica in Rome.</desc>
+  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="tv-eeuu.ewtn">
+    <title>Perspectiva Católica</title>
+    <sub-title>El valor de la vida</sub-title>
+    <desc>Juan Matute, jinete internacional de doma clásica, nos comparte su reflexión sobre el valor de la vida a partir de una experiencia que marcó un antes y un después en su historia. Tras vivir una experiencia cercana a la muerte, Juan se vio impulsado a replantearse sus prioridades, el sentido de su existencia y aquello que realmente importa. Una conversación sobre la fragilidad de la vida y la oportunidad de descubrir su verdadero valor.</desc>
   </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="tv-latam.ewtn">
-    <title>San Juan children's choir presents: siempre Navidad</title>
-    <desc>El Coro de Niños de San Juan celebra la Navidad con un concierto festivo que muestra el espíritu alegre de la temporada navideña en Puerto Rico.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/san-juan-childrens-choir-presents-siempre-navidad-381-182388.jpg" />
+  <programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="tv-eeuu.ewtn">
+    <title>Creados para amar</title>
+    <sub-title>¿Existe un derecho sin el cual todos los demás dejan de tener sentido?</sub-title>
+    <desc>Este episodio presenta el derecho a la vida como fundamento de todos los demás derechos humanos.</desc>
   </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="tv-latam.ewtn">
-    <title>Urbi et orbi,  a la ciudad y el mundo</title>
-    <sub-title>Urbi et orbi: Mensaje y bendición de Navidad</sub-title>
-    <desc>Católicos de todo el mundo se unen con expectación, aguardando el mensaje navideño de esperanza y fe del Papa León XIV.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/urbi-et-orbi-message-and-blessing-UOB.jpg" />
+  <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="tv-eeuu.ewtn">
+    <title>Donde Dios llora</title>
+    <sub-title>República Centroafricana: Pigmeo y brujas, el cuidado de los más vulnerables</sub-title>
+    <desc>Muestra el sufrimiento de los cristianos hoy en lugares donde los fieles no pueden vivir plenamente su fe debido a restricciones políticas, sociales y económicas. Con entrevistas a obispos, sacerdotes, misioneros y laicos que relatan los padecimientos y necesidades de la Iglesia, dando testimonio de su fe y esperanza en el Señor.</desc>
   </programme>
-  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="tv-latam.ewtn">
-    <title>Via crucis</title>
-    <desc>Siga al Señor Jesús en su camino al Calvario a través de este Vía Crucis dramatizado.</desc>
+  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="tv-eeuu.ewtn">
+    <title>Dejenme ir por este camino</title>
+    <sub-title>La Creación  de una Raza de Mártires</sub-title>
+    <desc>Serie documental de cuatro episodios que investiga  la historia del cristianismo en Japón, desde la llegada de San Francisco Javier y sus misioneros en 1549 a la ceremonia de beatificación de 188 mártires japoneses  en 2008.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/la-creacion-de-una-raza-de-martires-WTP00001.jpg" />
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="tv-latam.ewtn">
-    <title>Santo Rosario</title>
-    <sub-title>Misterios dolorosos</sub-title>
-    <desc>En los Misterios Dolorosos meditamos sobre la vida de Jesús desde la Oración de Jesús en el Huerto de Getsemaní hasta su Muerte y Crucifixión.</desc>
+  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="tv-eeuu.ewtn">
+    <title>Vaticano</title>
+    <sub-title>Los sonidos sagrados de la Navidad</sub-title>
+    <desc>Esta semana en Vaticano: Descubrimos cómo la música sacra cobra un significado especial durante la Navidad y se convierte en expresión de la alegría y el asombro ante el nacimiento de Cristo. A través de los conciertos de la Fondazione Pro Musica e Arte Sacra de Roma, conocemos cómo la música puede ser un camino hacia la oración, una forma de alabanza y un medio para transformar los corazones. Como ha recordado el papa León XIV a los fieles: «No hay Navidad sin cantos».</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
   </programme>
-  <programme start="20261225123000 +0000" stop="20261225125000 +0000" channel="tv-latam.ewtn">
-    <title>Coronilla de la misericordia divina - latinoamerica</title>
-    <desc>El Padre Luís Eduardo Rodríguez Rodríguez, nos lleva por un viaje alrededor de toda Latinoamérica, rezando la Divina Misericordia.</desc>
+  <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="tv-eeuu.ewtn">
+    <title>Los caminos de Jesus</title>
+    <sub-title>Lago de Genesaret</sub-title>
+    <desc>En el lago de Genesaret o mar de Galilea, Jesús obró muchos milagros como la calma de la tempestad y las dos pescas milagrosas. En sus riberas, Jesús llamó a sus primeros discípulos y predicó a la muchedumbre.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/lago-de-genesaret-LCD00004.jpg" />
   </programme>
-  <programme start="20261225125000 +0000" stop="20261225130000 +0000" channel="tv-latam.ewtn">
+  <programme start="20270101050000 +0000" stop="20270101063000 +0000" channel="tv-eeuu.ewtn">
+    <title>Misa solemne de reparación</title>
+    <desc>Únete a los Misioneros Franciscanos de la Palabra Eterna el día de Año Nuevo para celebrar la Misa Solemne de Reparación, mientras buscamos la expiación de los pecados del año pasado y comenzamos de nuevo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="tv-eeuu.ewtn">
+    <title>El último llamado. Faustina, apóstol de la Divina Misericordia</title>
+    <desc>La historia de Faustina Kowalska, una joven religiosa polaca, quien recibió de Dios la tarea de divulgar el mensaje y la devoción de la Divina Misericordia. Desde entonces, su devoción se ha extendido por todo el mundo y ha tocado muchas almas.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/el-ultimo-llamado-faustina-apostol-de-la-divina-misericordia-381-226949.jpg" />
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="tv-eeuu.ewtn">
+    <title>La misericordia y el perdón</title>
+    <sub-title>Abrazo del cielo</sub-title>
+    <desc>Elsa nos comparte su testimonio de acogida de ese Abrazo del Cielo que recibimos cuando acogemos el Plan de Dios en nuestras vidas. Después de haber tenido varias pérdidas gestacionales y el posterior nacimiento de su hija sintió ese abrazo de Dios que nunca la dejó de lado.</desc>
+  </programme>
+  <programme start="20270101073000 +0000" stop="20270101080000 +0000" channel="tv-eeuu.ewtn">
+    <title>Periferias</title>
+    <sub-title>Tendiendo Puentes</sub-title>
+    <desc>Los testimonios de dos jóvenes que militaron en la guerrilla colombiana y que gracias al trabajo de reinserción de la Iglesia hoy viven los frutos de la paz en la población de Santander de Quilichao.</desc>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="tv-eeuu.ewtn">
+    <title>Vaticano</title>
+    <sub-title>Los sonidos sagrados de la Navidad</sub-title>
+    <desc>Esta semana en Vaticano: Descubrimos cómo la música sacra cobra un significado especial durante la Navidad y se convierte en expresión de la alegría y el asombro ante el nacimiento de Cristo. A través de los conciertos de la Fondazione Pro Musica e Arte Sacra de Roma, conocemos cómo la música puede ser un camino hacia la oración, una forma de alabanza y un medio para transformar los corazones. Como ha recordado el papa León XIV a los fieles: «No hay Navidad sin cantos».</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
+  </programme>
+  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="tv-eeuu.ewtn">
+    <title>La familia: familia, escuela de virtudes cristianas</title>
+    <sub-title>Templanza y autodominio</sub-title>
+    <desc>Serie producida gracias al apoyo del IEEE (Instituto Europe de los Estudios de la Educación), grabada en Madrid, España, con especialistas en el tema educativo procedentes de diferentes países. La serie desarrolla el tema de la Familia como Escuela de Virtudes Cristianas.</desc>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="tv-eeuu.ewtn">
+    <title>Celebración eucarística de la solemnidad de Santa María, Madre de Dios</title>
+    <sub-title>Celebración eucarística de la solemnidad de santa María, Madre de Dios</sub-title>
+    <desc>El Papa León XIV presidirá la Santa Misa en la Basílica de San Pedro.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="tv-eeuu.ewtn">
+    <title>Estoy contigo: un documental sobre Carlo Acutis</title>
+    <desc>Documental original de EWTN grabado en Italia. Presenta el testimonio espiritual y de vida del beato Carlo Acutis, cuya sabiduría spiritual sobrepasó su corta edad. Su devoción a Jesús en el Santísimo Sacramento y su fervor para dar a conocer las verdades de los Milagros Eucarísticos en el mundo han fortalecido y renovado la devoción eucarística en todo el mundo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/estoy-contigo-un-documental-sobre-carlo-acutis-381-374895.jpg" />
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101112000 +0000" channel="tv-eeuu.ewtn">
+    <title>Ángelus con el Papa León XIV</title>
+    <desc>El Papa León XIV reza el Ángelus desde Roma. Esta oración especial, acompañada del toque de la campana del Ángelus, conmemora la Encarnación de Cristo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/angelus-with-pope-leo-xiv-381-392950.jpg" />
+  </programme>
+  <programme start="20270101112000 +0000" stop="20270101113000 +0000" channel="tv-eeuu.ewtn">
     <title>Las letanías</title>
     <sub-title>Letanía al Sagrado Corazón de Jesús</sub-title>
     <desc>Letanías de EWTN desde el Santuario del Santísimo Sacramento en Hanceville, Alabama.</desc>
   </programme>
-  <programme start="20261225130000 +0000" stop="20261225143000 +0000" channel="tv-latam.ewtn">
-    <title>Santa Misa de la natividad del señor</title>
-    <sub-title>Solemn mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
-  </programme>
-  <programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="tv-latam.ewtn">
-    <title>La primera Navidad</title>
-    <desc>Esta colorida producción animada narra la historia tradicional del nacimiento de Jesús, en el momento en que María y José inician el viaje desde Nazaret a Belén, pasando por el encuentro con el dueño de la posada quien no tiene lugar para ellos pero les proporciona un refugio en un establo donde María da a luz, hasta llegar al anuncio a los pastores, la llegada de los Reyes Magos quienes atraviesan el desierto guiados por la estrella y la presencia de Rebecca, la hija del posadero, y de Daniel, el pastorcillo. Este programa ofrece villancicos tradicionales como Noche de paz, entre otros.</desc>
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="tv-latam.ewtn">
-    <title>Zero AD mesa redonda</title>
-    <desc>Omar Aguilar se sienta a la mesa con el P. Willie Peña, sacerdote y director teatral; Frank Morera, apologista y biblista; y Leo Severino, guionista y productor, para conversar y analizar la película Zero A.D.: El Nacimiento de Cristo.</desc>
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="tv-latam.ewtn">
-    <title>La misericordia y el perdón</title>
-    <sub-title>El enfermo, terreno sagrado</sub-title>
-    <desc>La escena de Moisés ante la zarza ardiente en la que Dios le pide a Moisés que se quite las sandalias por estar en terreno sagrado funciona como una metáfora excelente para la actitud que habremos de tener ante el enfermo, ese espacio de fragilidad humana en donde la persona humana se presenta en su máxima debilidad.</desc>
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="tv-latam.ewtn">
-    <title>Camino de esperanza</title>
-    <sub-title>Qué es un tribunal eclesiástico y cómo funciona la nulidad matrimonial</sub-title>
-    <desc>Los Tribunales Eclesiásticos tienen particularidades propias referidas a los asuntos que tratan en el ámbito de la Iglesia. La nulidad matrimonial es uno de esos asuntos tratados por estos tribunales.</desc>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="tv-latam.ewtn">
-    <title>Vaticano</title>
-    <sub-title>Celebrando la Inmaculada Concepción</sub-title>
-    <desc>Esta semana en Vaticano: mientras Roma se prepara para celebrar la solemnidad de la Inmaculada Concepción, exploramos las tradiciones, los movimientos y la música que honran a la Santísima Virgen María. Descubrimos la tradicional coronación anual de la imagen de la Virgen en Roma y visitamos la Milicia de la Inmaculada, fundada por san Maximiliano Kolbe. También conversamos con el superior general de los Marianos de la Inmaculada Concepción sobre la historia del dogma y nos adentramos en la tradición musical mariana de la basílica de Santa María la Mayor.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
-  </programme>
-  <programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="tv-latam.ewtn">
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="tv-eeuu.ewtn">
     <title>Via crucis</title>
     <desc>Siga al Señor Jesús en su camino al Calvario a través de este Vía Crucis dramatizado.</desc>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225193000 +0000" channel="tv-latam.ewtn">
-    <title>Santa Misa de la natividad del señor</title>
-    <sub-title>Solemn mass of Christmas:  EWTN</sub-title>
-    <desc>The Franciscan Missionaries of the Eternal Word celebrate the Solemn Christmas Mass at Our Lady of the Angels Chapel in Irondale, Alabama, honoring the glorious birth of our Lord.</desc>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="tv-eeuu.ewtn">
+    <title>Santo Rosario</title>
+    <sub-title>Misterios dolorosos</sub-title>
+    <desc>En los Misterios Dolorosos meditamos sobre la vida de Jesús desde la Oración de Jesús en el Huerto de Getsemaní hasta su Muerte y Crucifixión.</desc>
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225210000 +0000" channel="tv-latam.ewtn">
-    <title>Santa Misa del día de Navidad (BNSIC)</title>
-    <sub-title>La Santa Misa del dia de Navidad  (BNSIC)</sub-title>
-    <desc>En vivo desde el Santuario Nacional de la Basílica de la Inmaculada Concepción en Washington DC.</desc>
+  <programme start="20270101123000 +0000" stop="20270101140000 +0000" channel="tv-eeuu.ewtn">
+    <title>Misa solemne de reparación</title>
+    <desc>Únete a los Misioneros Franciscanos de la Palabra Eterna el día de Año Nuevo para celebrar la Misa Solemne de Reparación, mientras buscamos la expiación de los pecados del año pasado y comenzamos de nuevo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="tv-latam.ewtn">
+  <programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="tv-eeuu.ewtn">
+    <title>Coronilla de los siete dolores de la virgen Maria</title>
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="tv-eeuu.ewtn">
+    <title>Mi ratito con Jesús</title>
+    <sub-title>Maria, Madre de Dios (soleminidad)</sub-title>
+    <desc>Enrique ha obtenido malas calificaciones en el colegio y su padre le ha castigado sin ir al campamento de la parroquia. Entonces, decide acudir a la intercesión de su madre y, finalmente, consigue que le dejen ir. El padre Luis explica que la Virgen María es nuestra mejor intercesora ante su Hijo Jesús y vela por nosotros como una madre. Todos viajan a Caná para ver cómo María arrancó de Jesús su primer milagro y, después, llegan al Calvario, donde el mismo Jesús nos la dio como Madre.</desc>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="tv-eeuu.ewtn">
+    <title>Perspectiva Católica</title>
+    <sub-title>El valor de la vida</sub-title>
+    <desc>Juan Matute, jinete internacional de doma clásica, nos comparte su reflexión sobre el valor de la vida a partir de una experiencia que marcó un antes y un después en su historia. Tras vivir una experiencia cercana a la muerte, Juan se vio impulsado a replantearse sus prioridades, el sentido de su existencia y aquello que realmente importa. Una conversación sobre la fragilidad de la vida y la oportunidad de descubrir su verdadero valor.</desc>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="tv-eeuu.ewtn">
+    <title>Nuestra senora en las sagradas escrituras</title>
+    <sub-title>Maria en el apocolipsis</sub-title>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="tv-eeuu.ewtn">
+    <title>Santo Rosario</title>
+    <sub-title>Misterios dolorosos</sub-title>
+    <desc>En los Misterios Dolorosos meditamos sobre la vida de Jesús desde la Oración de Jesús en el Huerto de Getsemaní hasta su Muerte y Crucifixión.</desc>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="tv-eeuu.ewtn">
+    <title>Via crucis</title>
+    <desc>Siga al Señor Jesús en su camino al Calvario a través de este Vía Crucis dramatizado.</desc>
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="tv-eeuu.ewtn">
+    <title>Si lo hubiera sabido</title>
+    <desc>El Padre Stephen Lesniewski, un sacerdote de Chicago se inspiró en los conmovedores testimonios de mujeres para producir este programa que muestra las dolorosas consecuencias del aborto.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/si-lo-hubiera-sabido-381-348537.jpg" />
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="tv-eeuu.ewtn">
     <title>Lo mejor de la Madre Angélica</title>
-    <sub-title>Bishop Thomas Doran</sub-title>
+    <sub-title>Gospel of Luke</sub-title>
     <desc>La Madre Angélica, fundadora de EWTN, comparte su alegría y amor a Dios con el público. Junto a sus invitados especiales, analiza importantes asuntos sobre la fe y ofrece soluciones prácticas a los problemas que se presentan en la vida.</desc>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="tv-latam.ewtn">
-    <title>En la herida está la misión</title>
-    <sub-title>La culpa y la vergüenza</sub-title>
-    <desc>El bienestar de la persona humana está ligado a la correcta interpretación de sus emociones. La sanación interior pasa necesariamente por este proceso. Abordamos la complejidad de las emociones de culpa y vergüenza.</desc>
+  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="tv-eeuu.ewtn">
+    <title>Vaticano</title>
+    <sub-title>Los sonidos sagrados de la Navidad</sub-title>
+    <desc>Esta semana en Vaticano: Descubrimos cómo la música sacra cobra un significado especial durante la Navidad y se convierte en expresión de la alegría y el asombro ante el nacimiento de Cristo. A través de los conciertos de la Fondazione Pro Musica e Arte Sacra de Roma, conocemos cómo la música puede ser un camino hacia la oración, una forma de alabanza y un medio para transformar los corazones. Como ha recordado el papa León XIV a los fieles: «No hay Navidad sin cantos».</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
   </programme>
-  <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="tv-latam.ewtn">
-    <title>San Juan children's choir presents: siempre Navidad</title>
-    <desc>El Coro de Niños de San Juan celebra la Navidad con un concierto festivo que muestra el espíritu alegre de la temporada navideña en Puerto Rico.</desc>
-    <icon src="https://www.ewtn.com/img/tv/highlights/san-juan-childrens-choir-presents-siempre-navidad-381-182388.jpg" />
+  <programme start="20270101193000 +0000" stop="20270101210000 +0000" channel="tv-eeuu.ewtn">
+    <title>Solemnidad de María, Santa Madre de Dios</title>
+    <desc>Les invitamos a unirse a nosotros en la celebración de la Solemnidad de María, la Santa Madre de Dios.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemnidad-de-maria-santa-madre-de-dios-MDB.jpg" />
   </programme>
-  <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="tv-latam.ewtn">
-    <title>La misericordia y el perdón</title>
-    <sub-title>El enfermo, terreno sagrado</sub-title>
-    <desc>La escena de Moisés ante la zarza ardiente en la que Dios le pide a Moisés que se quite las sandalias por estar en terreno sagrado funciona como una metáfora excelente para la actitud que habremos de tener ante el enfermo, ese espacio de fragilidad humana en donde la persona humana se presenta en su máxima debilidad.</desc>
+  <programme start="20270101210000 +0000" stop="20270101223000 +0000" channel="tv-eeuu.ewtn">
+    <title>Misa solemne de reparación</title>
+    <desc>Únete a los Misioneros Franciscanos de la Palabra Eterna el día de Año Nuevo para celebrar la Misa Solemne de Reparación, mientras buscamos la expiación de los pecados del año pasado y comenzamos de nuevo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
   </programme>
-  <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="tv-latam.ewtn">
-    <title>Camino de esperanza</title>
-    <sub-title>Qué es un tribunal eclesiástico y cómo funciona la nulidad matrimonial</sub-title>
-    <desc>Los Tribunales Eclesiásticos tienen particularidades propias referidas a los asuntos que tratan en el ámbito de la Iglesia. La nulidad matrimonial es uno de esos asuntos tratados por estos tribunales.</desc>
+  <programme start="20270101223000 +0000" stop="20270102000000 +0000" channel="tv-eeuu.ewtn">
+    <title>Celebración eucarística de la solemnidad de Santa María, Madre de Dios</title>
+    <sub-title>Celebración eucarística de la solemnidad de santa María, Madre de Dios</sub-title>
+    <desc>El Papa León XIV presidirá la Santa Misa en la Basílica de San Pedro.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
   </programme>
+  <channel id="tv-latam.ewtn">
+    <display-name>EWTN Latinoamérica</display-name>
+  </channel>
   <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="tv-latam.ewtn">
     <title>Vaticano</title>
     <sub-title>Las calles, los santuarios y los santos del Papa Francisco</sub-title>
@@ -9552,5 +9446,173 @@
     <title>Creados para amar</title>
     <sub-title>¿Existe un derecho sin el cual todos los demás dejan de tener sentido?</sub-title>
     <desc>Este episodio presenta el derecho a la vida como fundamento de todos los demás derechos humanos.</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="tv-latam.ewtn">
+    <title>Vaticano</title>
+    <sub-title>Los sonidos sagrados de la Navidad</sub-title>
+    <desc>Esta semana en Vaticano: Descubrimos cómo la música sacra cobra un significado especial durante la Navidad y se convierte en expresión de la alegría y el asombro ante el nacimiento de Cristo. A través de los conciertos de la Fondazione Pro Musica e Arte Sacra de Roma, conocemos cómo la música puede ser un camino hacia la oración, una forma de alabanza y un medio para transformar los corazones. Como ha recordado el papa León XIV a los fieles: «No hay Navidad sin cantos».</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
+  </programme>
+  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="tv-latam.ewtn">
+    <title>Los caminos de Jesus</title>
+    <sub-title>Lago de Genesaret</sub-title>
+    <desc>En el lago de Genesaret o mar de Galilea, Jesús obró muchos milagros como la calma de la tempestad y las dos pescas milagrosas. En sus riberas, Jesús llamó a sus primeros discípulos y predicó a la muchedumbre.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/lago-de-genesaret-LCD00004.jpg" />
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="tv-latam.ewtn">
+    <title>Perspectiva Católica</title>
+    <sub-title>El valor de la vida</sub-title>
+    <desc>Juan Matute, jinete internacional de doma clásica, nos comparte su reflexión sobre el valor de la vida a partir de una experiencia que marcó un antes y un después en su historia. Tras vivir una experiencia cercana a la muerte, Juan se vio impulsado a replantearse sus prioridades, el sentido de su existencia y aquello que realmente importa. Una conversación sobre la fragilidad de la vida y la oportunidad de descubrir su verdadero valor.</desc>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="tv-latam.ewtn">
+    <title>Dejenme ir por este camino</title>
+    <sub-title>La Creación  de una Raza de Mártires</sub-title>
+    <desc>Serie documental de cuatro episodios que investiga  la historia del cristianismo en Japón, desde la llegada de San Francisco Javier y sus misioneros en 1549 a la ceremonia de beatificación de 188 mártires japoneses  en 2008.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/la-creacion-de-una-raza-de-martires-WTP00001.jpg" />
+  </programme>
+  <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="tv-latam.ewtn">
+    <title>Creados para amar</title>
+    <sub-title>¿Existe un derecho sin el cual todos los demás dejan de tener sentido?</sub-title>
+    <desc>Este episodio presenta el derecho a la vida como fundamento de todos los demás derechos humanos.</desc>
+  </programme>
+  <programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="tv-latam.ewtn">
+    <title>Nuestra senora en las sagradas escrituras</title>
+    <sub-title>Maria escogida de Dios</sub-title>
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="tv-latam.ewtn">
+    <title>Vaticano</title>
+    <sub-title>Los sonidos sagrados de la Navidad</sub-title>
+    <desc>Esta semana en Vaticano: Descubrimos cómo la música sacra cobra un significado especial durante la Navidad y se convierte en expresión de la alegría y el asombro ante el nacimiento de Cristo. A través de los conciertos de la Fondazione Pro Musica e Arte Sacra de Roma, conocemos cómo la música puede ser un camino hacia la oración, una forma de alabanza y un medio para transformar los corazones. Como ha recordado el papa León XIV a los fieles: «No hay Navidad sin cantos».</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="tv-latam.ewtn">
+    <title>Los caminos de Jesus</title>
+    <sub-title>Lago de Genesaret</sub-title>
+    <desc>En el lago de Genesaret o mar de Galilea, Jesús obró muchos milagros como la calma de la tempestad y las dos pescas milagrosas. En sus riberas, Jesús llamó a sus primeros discípulos y predicó a la muchedumbre.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/lago-de-genesaret-LCD00004.jpg" />
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101063000 +0000" channel="tv-latam.ewtn">
+    <title>Misa solemne de reparación</title>
+    <desc>Únete a los Misioneros Franciscanos de la Palabra Eterna el día de Año Nuevo para celebrar la Misa Solemne de Reparación, mientras buscamos la expiación de los pecados del año pasado y comenzamos de nuevo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="tv-latam.ewtn">
+    <title>El último llamado. Faustina, apóstol de la Divina Misericordia</title>
+    <desc>La historia de Faustina Kowalska, una joven religiosa polaca, quien recibió de Dios la tarea de divulgar el mensaje y la devoción de la Divina Misericordia. Desde entonces, su devoción se ha extendido por todo el mundo y ha tocado muchas almas.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/el-ultimo-llamado-faustina-apostol-de-la-divina-misericordia-381-226949.jpg" />
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="tv-latam.ewtn">
+    <title>En la herida está la misión</title>
+    <sub-title>Amor esponsal</sub-title>
+    <desc>Las heridas son fruto de la ruptura de nuestros vínculos con nosotros mismos, con los demás o con Dios. Frente a esta desconexión, las catequesis sobre la Teología del Cuerpo de san Juan Pablo II nos ofrecen una respuesta profunda para comprender al ser humano en sus dimensiones corporal, espiritual y relacional dentro del amor esponsal.</desc>
+  </programme>
+  <programme start="20270101073000 +0000" stop="20270101080000 +0000" channel="tv-latam.ewtn">
+    <title>Nuestra senora en las sagradas escrituras</title>
+    <sub-title>Maria en el apocolipsis</sub-title>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="tv-latam.ewtn">
+    <title>Vaticano</title>
+    <sub-title>Los sonidos sagrados de la Navidad</sub-title>
+    <desc>Esta semana en Vaticano: Descubrimos cómo la música sacra cobra un significado especial durante la Navidad y se convierte en expresión de la alegría y el asombro ante el nacimiento de Cristo. A través de los conciertos de la Fondazione Pro Musica e Arte Sacra de Roma, conocemos cómo la música puede ser un camino hacia la oración, una forma de alabanza y un medio para transformar los corazones. Como ha recordado el papa León XIV a los fieles: «No hay Navidad sin cantos».</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
+  </programme>
+  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="tv-latam.ewtn">
+    <title>Si lo hubiera sabido</title>
+    <desc>El Padre Stephen Lesniewski, un sacerdote de Chicago se inspiró en los conmovedores testimonios de mujeres para producir este programa que muestra las dolorosas consecuencias del aborto.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/si-lo-hubiera-sabido-381-348537.jpg" />
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="tv-latam.ewtn">
+    <title>Celebración eucarística de la solemnidad de Santa María, Madre de Dios</title>
+    <sub-title>Celebración eucarística de la solemnidad de santa María, Madre de Dios</sub-title>
+    <desc>El Papa León XIV presidirá la Santa Misa en la Basílica de San Pedro.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="tv-latam.ewtn">
+    <title>Estoy contigo: un documental sobre Carlo Acutis</title>
+    <desc>Documental original de EWTN grabado en Italia. Presenta el testimonio espiritual y de vida del beato Carlo Acutis, cuya sabiduría spiritual sobrepasó su corta edad. Su devoción a Jesús en el Santísimo Sacramento y su fervor para dar a conocer las verdades de los Milagros Eucarísticos en el mundo han fortalecido y renovado la devoción eucarística en todo el mundo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/estoy-contigo-un-documental-sobre-carlo-acutis-381-374895.jpg" />
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101112000 +0000" channel="tv-latam.ewtn">
+    <title>Ángelus con el Papa León XIV</title>
+    <desc>El Papa León XIV reza el Ángelus desde Roma. Esta oración especial, acompañada del toque de la campana del Ángelus, conmemora la Encarnación de Cristo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/angelus-with-pope-leo-xiv-381-392950.jpg" />
+  </programme>
+  <programme start="20270101112000 +0000" stop="20270101113000 +0000" channel="tv-latam.ewtn">
+    <title>Las letanías</title>
+    <sub-title>Letanía al Sagrado Corazón de Jesús</sub-title>
+    <desc>Letanías de EWTN desde el Santuario del Santísimo Sacramento en Hanceville, Alabama.</desc>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="tv-latam.ewtn">
+    <title>Via crucis</title>
+    <desc>Siga al Señor Jesús en su camino al Calvario a través de este Vía Crucis dramatizado.</desc>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="tv-latam.ewtn">
+    <title>Santo Rosario</title>
+    <sub-title>Misterios dolorosos</sub-title>
+    <desc>En los Misterios Dolorosos meditamos sobre la vida de Jesús desde la Oración de Jesús en el Huerto de Getsemaní hasta su Muerte y Crucifixión.</desc>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101140000 +0000" channel="tv-latam.ewtn">
+    <title>Misa solemne de reparación</title>
+    <desc>Únete a los Misioneros Franciscanos de la Palabra Eterna el día de Año Nuevo para celebrar la Misa Solemne de Reparación, mientras buscamos la expiación de los pecados del año pasado y comenzamos de nuevo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="tv-latam.ewtn">
+    <title>Coronilla de los siete dolores de la virgen Maria</title>
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="tv-latam.ewtn">
+    <title>Mi ratito con Jesús</title>
+    <sub-title>Maria, Madre de Dios (soleminidad)</sub-title>
+    <desc>Enrique ha obtenido malas calificaciones en el colegio y su padre le ha castigado sin ir al campamento de la parroquia. Entonces, decide acudir a la intercesión de su madre y, finalmente, consigue que le dejen ir. El padre Luis explica que la Virgen María es nuestra mejor intercesora ante su Hijo Jesús y vela por nosotros como una madre. Todos viajan a Caná para ver cómo María arrancó de Jesús su primer milagro y, después, llegan al Calvario, donde el mismo Jesús nos la dio como Madre.</desc>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="tv-latam.ewtn">
+    <title>Perspectiva Católica</title>
+    <sub-title>El valor de la vida</sub-title>
+    <desc>Juan Matute, jinete internacional de doma clásica, nos comparte su reflexión sobre el valor de la vida a partir de una experiencia que marcó un antes y un después en su historia. Tras vivir una experiencia cercana a la muerte, Juan se vio impulsado a replantearse sus prioridades, el sentido de su existencia y aquello que realmente importa. Una conversación sobre la fragilidad de la vida y la oportunidad de descubrir su verdadero valor.</desc>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="tv-latam.ewtn">
+    <title>La misericordia y el perdón</title>
+    <sub-title>Abrazo del cielo</sub-title>
+    <desc>Elsa nos comparte su testimonio de acogida de ese Abrazo del Cielo que recibimos cuando acogemos el Plan de Dios en nuestras vidas. Después de haber tenido varias pérdidas gestacionales y el posterior nacimiento de su hija sintió ese abrazo de Dios que nunca la dejó de lado.</desc>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="tv-latam.ewtn">
+    <title>Camino de esperanza</title>
+    <sub-title>Etapas del proceso de nulidad matrimonial - 1</sub-title>
+    <desc>En la diócesis de San Isidro el proceso de Nulidad Matrimonial, aunque uno, consta de dos partes, el proceso previo (llamado Camino de Esperanza) y luego el proceso legal. En esta primera parte se profundiza en "Camino de Esperanza"</desc>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="tv-latam.ewtn">
+    <title>Vaticano</title>
+    <sub-title>Los sonidos sagrados de la Navidad</sub-title>
+    <desc>Esta semana en Vaticano: Descubrimos cómo la música sacra cobra un significado especial durante la Navidad y se convierte en expresión de la alegría y el asombro ante el nacimiento de Cristo. A través de los conciertos de la Fondazione Pro Musica e Arte Sacra de Roma, conocemos cómo la música puede ser un camino hacia la oración, una forma de alabanza y un medio para transformar los corazones. Como ha recordado el papa León XIV a los fieles: «No hay Navidad sin cantos».</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/vaticano-SVA.jpg" />
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="tv-latam.ewtn">
+    <title>Via crucis</title>
+    <desc>Siga al Señor Jesús en su camino al Calvario a través de este Vía Crucis dramatizado.</desc>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101193000 +0000" channel="tv-latam.ewtn">
+    <title>Misa solemne de reparación</title>
+    <desc>Únete a los Misioneros Franciscanos de la Palabra Eterna el día de Año Nuevo para celebrar la Misa Solemne de Reparación, mientras buscamos la expiación de los pecados del año pasado y comenzamos de nuevo.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemn-mass-of-reparation-from-ewtn-RFE.jpg" />
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101210000 +0000" channel="tv-latam.ewtn">
+    <title>Solemnidad de María, Santa Madre de Dios</title>
+    <desc>Les invitamos a unirse a nosotros en la celebración de la Solemnidad de María, la Santa Madre de Dios.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/solemnidad-de-maria-santa-madre-de-dios-MDB.jpg" />
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="tv-latam.ewtn">
+    <title>Lo mejor de la Madre Angélica</title>
+    <sub-title>Gospel of Luke</sub-title>
+    <desc>La Madre Angélica, fundadora de EWTN, comparte su alegría y amor a Dios con el público. Junto a sus invitados especiales, analiza importantes asuntos sobre la fe y ofrece soluciones prácticas a los problemas que se presentan en la vida.</desc>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101233000 +0000" channel="tv-latam.ewtn">
+    <title>Celebración eucarística de la solemnidad de Santa María, Madre de Dios</title>
+    <sub-title>Celebración eucarística de la solemnidad de santa María, Madre de Dios</sub-title>
+    <desc>El Papa León XIV presidirá la Santa Misa en la Basílica de San Pedro.</desc>
+    <icon src="https://www.ewtn.com/img/tv/highlights/celebracion-eucaristica-de-la-solemnidad-de-santa-maria-madre-de-dios-MGL.jpg" />
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="tv-latam.ewtn">
+    <title>Camino de esperanza</title>
+    <sub-title>Etapas del proceso de nulidad matrimonial - 1</sub-title>
+    <desc>En la diócesis de San Isidro el proceso de Nulidad Matrimonial, aunque uno, consta de dos partes, el proceso previo (llamado Camino de Esperanza) y luego el proceso legal. En esta primera parte se profundiza en "Camino de Esperanza"</desc>
   </programme>
 </tv>
